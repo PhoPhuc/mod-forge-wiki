@@ -1,0 +1,10 @@
+node_modules/
+dist/
+crawl_cache/
+work/
+scripts/
+start-wiki.bat
+__pycache__/
+*.pyc
+.claude/
+.hallmark/

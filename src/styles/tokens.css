@@ -1,0 +1,65 @@
+/* Hallmark · shape: app screen · genre: editorial · theme: mc-wiki-dark · contrast: pass · v2.0.0 */
+/* Critique: Authentic Minecraft Wiki dark stone/emerald/gold palette with light archival toggle; zero literal colors outside this file. */
+
+:root {
+  --scrim: rgba(10, 12, 14, 0.72);
+  --bg-page: #1b1714;
+  --bg-surface: #252525;
+  --bg-subtle: #313131;
+  --bg-elevated: #2c2f2d;
+  --bg-slot: #5a5a5a;
+  --ink-primary: #f0eee9;
+  --ink-secondary: #d0cdc6;
+  --ink-muted: #a3a098;
+  --border-subtle: #474747;
+  --border-strong: #171717;
+  --bevel-hi: #8a8a8a;
+  --bevel-lo: #181818;
+  --accent: #3d8b52;
+  --accent-hover: #4ca564;
+  --accent-soft: #1f3c27;
+  --accent-warm: #ffd23f;
+  --accent-warm-soft: #3a3014;
+  --success: #52c478;
+  --success-soft: #183622;
+  --warning: #ffd23f;
+  --warning-soft: #382e12;
+  --hp-red: #d93636;
+  --hp-purple: #9e47d6;
+  --hp-yellow: #e0a832;
+  --hp-blue: #3888d9;
+  --hp-green: #3ca358;
+  --focus-ring: #ffd23f;
+
+  --font-serif: "Newsreader", Georgia, serif;
+  --font-mc: "VT323", var(--font-serif); /* Vietnamese-capable pixel face for large headings only. To try another: Tiny5 (chunkier) or Handjet, then change the family in index.html too. */
+  --mc-text-shadow: rgba(0, 0, 0, 0.9); /* hard 1-pixel drop shadow under display headings, like in-game text */
+  --font-sans: "Be Vietnam Pro", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+
+  --radius-sm: 2px;
+  --radius-md: 3px;
+  --radius-lg: 4px;
+
+  --dur-micro: 120ms;
+  --dur-short: 200ms;
+
+  --sidebar-w: 248px;
+  --topbar-h: 58px;
+  --content-max: 1140px;
+}
+
+
+/* Viewer stages: sky gradient, light colours and floor tint per creature habitat */
+[data-env] { --env-sky-top: #1d2630; --env-sky-bottom: #3b4a3a; --env-light: #ffffff; --env-rim: #88bbff; --env-floor: #c8c8c8; }
+[data-env="nether"] { --env-sky-top: #1b0707; --env-sky-bottom: #5a1a0e; --env-light: #ffb98a; --env-rim: #ff5a2a; --env-floor: #d9a0a0; }
+[data-env="end"] { --env-sky-top: #07040f; --env-sky-bottom: #231a3d; --env-light: #d8c8ff; --env-rim: #8f5fff; --env-floor: #e0dca8; }
+[data-env="desert"] { --env-sky-top: #4a8bb8; --env-sky-bottom: #e6c98c; --env-light: #fff1cf; --env-rim: #ffd28a; --env-floor: #ffffff; }
+[data-env="ocean"] { --env-sky-top: #04223a; --env-sky-bottom: #0e5a7a; --env-light: #b8e8ff; --env-rim: #3fd0d0; --env-floor: #a8d8d0; }
+[data-env="ice"] { --env-sky-top: #1c3550; --env-sky-bottom: #9ec8e6; --env-light: #eaf6ff; --env-rim: #8fd0ff; --env-floor: #ffffff; }
+[data-env="crypt"] { --env-sky-top: #07090c; --env-sky-bottom: #1c222b; --env-light: #b8c4d8; --env-rim: #4a7acf; --env-floor: #b0b0b8; }
+[data-env="factory"] { --env-sky-top: #0c1114; --env-sky-bottom: #2a363c; --env-light: #e8f0ff; --env-rim: #ffb347; --env-floor: #b8b8b8; }
+[data-env="geode"] { --env-sky-top: #120a24; --env-sky-bottom: #3d2468; --env-light: #f0d8ff; --env-rim: #c27bff; --env-floor: #d8b8ff; }
+[data-env="overworld"] { --env-sky-top: #4f86c0; --env-sky-bottom: #b9dcf0; --env-light: #ffffff; --env-rim: #88bbff; --env-floor: #8fc070; }
+[data-env="celestial"] { --env-sky-top: #04081a; --env-sky-bottom: #16305e; --env-light: #cfe4ff; --env-rim: #5fc8ff; --env-floor: #8a8ab0; }
+.viewer-3d-canvas[data-env] { background: linear-gradient(to bottom, var(--env-sky-top) 0%, var(--env-sky-bottom) 100%); }

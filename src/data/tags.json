@@ -1,0 +1,370 @@
+{
+ "#forge:ingots/gold": {
+  "id": "minecraft:gold_ingot",
+  "label": "Phôi vàng (hoặc tương đương)"
+ },
+ "#apotheosis:deepslate": {
+  "id": "minecraft:deepslate",
+  "label": "Đá bảng sâu (hoặc tương đương)"
+ },
+ "#minecraft:candles": {
+  "id": "minecraft:candle",
+  "label": "Nến (hoặc tương đương)"
+ },
+ "#forge:bookshelves": {
+  "id": "minecraft:bookshelf",
+  "label": "Kệ sách (hoặc tương đương)"
+ },
+ "#planks": {
+  "id": "minecraft:oak_planks",
+  "label": "Ván gỗ sồi (hoặc tương đương)"
+ },
+ "#forge:ingots/iron": {
+  "id": "minecraft:iron_ingot",
+  "label": "Phôi sắt (hoặc tương đương)"
+ },
+ "#apotheosis:infused_shelves": {
+  "id": "apotheosis:deepshelf",
+  "label": "Nhóm: infused shelves"
+ },
+ "#minecraft:fishes": {
+  "id": "minecraft:cod",
+  "label": "Cá tuyết sống (hoặc tương đương)"
+ },
+ "#forge:ingots/netherite": {
+  "id": "minecraft:netherite_ingot",
+  "label": "Phôi Netherit (hoặc tương đương)"
+ },
+ "#forge:ingots/copper": {
+  "id": "minecraft:copper_ingot",
+  "label": "Phôi đồng (hoặc tương đương)"
+ },
+ "#forge:ender_pearls": {
+  "id": "minecraft:ender_pearl",
+  "label": "Ngọc Ender (hoặc tương đương)"
+ },
+ "#forge:storage_blocks/gold": {
+  "id": "minecraft:gold_block",
+  "label": "Khối vàng (hoặc tương đương)"
+ },
+ "#forge:gems/diamond": {
+  "id": "minecraft:diamond",
+  "label": "Kim cương (hoặc tương đương)"
+ },
+ "#forge:storage_blocks/emerald": {
+  "id": "minecraft:emerald_block",
+  "label": "Khối ngọc lục bảo (hoặc tương đương)"
+ },
+ "#minecraft:planks": {
+  "id": "minecraft:oak_planks",
+  "label": "Ván gỗ sồi (hoặc tương đương)"
+ },
+ "#celestisynth:celestial_core_bases": {
+  "id": "celestisynth:celestial_core",
+  "label": "Lõi Thiên thể (hoặc cùng nhóm)"
+ },
+ "#forge:stone": {
+  "id": "minecraft:stone",
+  "label": "Đá (hoặc tương đương)"
+ },
+ "#forge:gems/amethyst": {
+  "id": "minecraft:amethyst_shard",
+  "label": "Mảnh thạch anh tím (hoặc tương đương)"
+ },
+ "#irons_spellbooks:arcane_ingot_base": {
+  "id": "irons_spellbooks:arcane_ingot",
+  "label": "Thỏi Huyền bí (hoặc cùng nhóm)"
+ },
+ "#irons_spellbooks:wizard_base_boots": {
+  "id": "irons_spellbooks:wizard_boots",
+  "label": "Nhóm: wizard base boots"
+ },
+ "#irons_spellbooks:wizard_base_chestplate": {
+  "id": "irons_spellbooks:wizard_chestplate",
+  "label": "Nhóm: wizard base chestplate"
+ },
+ "#irons_spellbooks:wizard_base_helmet": {
+  "id": "irons_spellbooks:wizard_helmet",
+  "label": "Nhóm: wizard base helmet"
+ },
+ "#irons_spellbooks:wizard_base_leggings": {
+  "id": "irons_spellbooks:wizard_leggings",
+  "label": "Nhóm: wizard base leggings"
+ },
+ "#irons_spellbooks:blood_focus": {
+  "id": "irons_spellbooks:blood_vial",
+  "label": "Nhóm: blood focus"
+ },
+ "#forge:ingots/mithril": {
+  "id": "irons_spellbooks:mithril_ingot",
+  "label": "Nhóm: ingots · mithril"
+ },
+ "#forge:nuggets/iron": {
+  "id": "minecraft:iron_nugget",
+  "label": "Hạt sắt (hoặc tương đương)"
+ },
+ "#forge:ingots/pyrium": {
+  "id": "irons_spellbooks:pyrium_ingot",
+  "label": "Nhóm: ingots · pyrium"
+ },
+ "#irons_spellbooks:ender_focus": {
+  "id": "minecraft:ender_pearl",
+  "label": "Nhóm: ender focus"
+ },
+ "#irons_spellbooks:lightning_focus": {
+  "id": "irons_spellbooks:lightning_bottle",
+  "label": "Nhóm: lightning focus"
+ },
+ "#irons_spellbooks:evocation_focus": {
+  "id": "minecraft:emerald",
+  "label": "Nhóm: evocation focus"
+ },
+ "#irons_spellbooks:fire_focus": {
+  "id": "minecraft:blaze_rod",
+  "label": "Nhóm: fire focus"
+ },
+ "#forge:glass": {
+  "id": "minecraft:glass",
+  "label": "Thủy tinh (hoặc tương đương)"
+ },
+ "#irons_spellbooks:holy_focus": {
+  "id": "irons_spellbooks:divine_pearl",
+  "label": "Nhóm: holy focus"
+ },
+ "#irons_spellbooks:ice_focus": {
+  "id": "irons_spellbooks:frozen_bone",
+  "label": "Nhóm: ice focus"
+ },
+ "#minecraft:wooden_slabs": {
+  "id": "minecraft:oak_slab",
+  "label": "Phiến gỗ sồi (hoặc tương đương)"
+ },
+ "#minecraft:wooden_fences": {
+  "id": "minecraft:oak_fence",
+  "label": "Hàng rào gỗ sồi (hoặc tương đương)"
+ },
+ "#minecraft:wool": {
+  "id": "minecraft:white_wool",
+  "label": "Len trắng (hoặc tương đương)"
+ },
+ "#irons_spellbooks:nature_focus": {
+  "id": "minecraft:poisonous_potato",
+  "label": "Nhóm: nature focus"
+ },
+ "#forge:raw_materials/iron": {
+  "id": "minecraft:raw_iron",
+  "label": "Sắt thô (hoặc tương đương)"
+ },
+ "#irons_spellbooks:twilight_gale_crystal": {
+  "id": "irons_spellbooks:twilight_gale",
+  "label": "Cuồng Phong Hoàng Hôn (hoặc cùng nhóm)"
+ },
+ "#irons_spellbooks:inscribed_rune": {
+  "id": "irons_spellbooks:fire_rune",
+  "label": "Nhóm: inscribed rune"
+ },
+ "#c:wood_sticks": {
+  "id": "minecraft:stick",
+  "label": "Gậy (hoặc tương đương)"
+ },
+ "#simplyswords:gems": {
+  "id": "simplyswords:iron_cutlass",
+  "label": "Đao hải tặc Sắt (hoặc cùng nhóm)"
+ },
+ "#simplyswords:gold_gear": {
+  "id": "simplyswords:gold_chakram",
+  "label": "Nhóm: gold gear"
+ },
+ "#simplyswords:iron_gear": {
+  "id": "simplyswords:iron_chakram",
+  "label": "Nhóm: iron gear"
+ },
+ "#c:adamantite_ingots": {
+  "id": null,
+  "label": "Nhóm: adamantite ingots"
+ },
+ "#simplyswords:uniques": {
+  "id": "simplyswords:watcher_claymore",
+  "label": "Nhóm: uniques"
+ },
+ "#forge:chests/wooden": {
+  "id": "minecraft:chest",
+  "label": "Rương (hoặc tương đương)"
+ },
+ "#forge:glass/colorless": {
+  "id": "minecraft:glass",
+  "label": "Thủy tinh (hoặc tương đương)"
+ },
+ "#forge:leather": {
+  "id": "minecraft:leather",
+  "label": "Da thuộc (hoặc tương đương)"
+ },
+ "#travelersbackpack:backpack_upgrades": {
+  "id": "travelersbackpack:iron_tier_upgrade",
+  "label": "Nhóm: backpack upgrades"
+ },
+ "#forge:string": {
+  "id": "minecraft:string",
+  "label": "Sợi chỉ (hoặc tương đương)"
+ },
+ "#forge:rods/blaze": {
+  "id": "minecraft:blaze_rod",
+  "label": "Que lửa (hoặc tương đương)"
+ },
+ "#forge:dyes/green": {
+  "id": "minecraft:green_dye",
+  "label": "Bột nhuộm xanh lá cây (hoặc tương đương)"
+ },
+ "#forge:sand": {
+  "id": "minecraft:sand",
+  "label": "Cát (hoặc tương đương)"
+ },
+ "#forge:eggs": {
+  "id": "minecraft:egg",
+  "label": "Trứng (hoặc tương đương)"
+ },
+ "#forge:crops/wheat": {
+  "id": "minecraft:wheat",
+  "label": "Lúa mì (hoặc tương đương)"
+ },
+ "#forge:feathers": {
+  "id": "minecraft:feather",
+  "label": "Lông (hoặc tương đương)"
+ },
+ "#minecraft:coals": {
+  "id": "minecraft:coal",
+  "label": "Than (hoặc tương đương)"
+ },
+ "#forge:end_stones": {
+  "id": "minecraft:end_stone",
+  "label": "Đá End (hoặc tương đương)"
+ },
+ "#forge:gems/emerald": {
+  "id": "minecraft:emerald",
+  "label": "Ngọc lục bảo (hoặc tương đương)"
+ },
+ "#forge:dusts/redstone": {
+  "id": "minecraft:redstone",
+  "label": "Bột Redstone (hoặc tương đương)"
+ },
+ "#forge:gunpowder": {
+  "id": "minecraft:gunpowder",
+  "label": "Thuốc súng (hoặc tương đương)"
+ },
+ "#forge:storage_blocks/lapis": {
+  "id": "minecraft:lapis_block",
+  "label": "Khối ngọc lưu ly (hoặc tương đương)"
+ },
+ "#forge:gems/lapis": {
+  "id": "minecraft:lapis_lazuli",
+  "label": "Ngọc lưu ly (hoặc tương đương)"
+ },
+ "#forge:gems/quartz": {
+  "id": "minecraft:quartz",
+  "label": "Thạch anh Nether (hoặc tương đương)"
+ },
+ "#forge:crops/nether_wart": {
+  "id": "minecraft:nether_wart",
+  "label": "Bướu Nether (hoặc tương đương)"
+ },
+ "#forge:netherrack": {
+  "id": "minecraft:netherrack",
+  "label": "Netherrack (hoặc tương đương)"
+ },
+ "#forge:crops/carrot": {
+  "id": "minecraft:carrot",
+  "label": "Cà rốt (hoặc tương đương)"
+ },
+ "#forge:seeds/pumpkin": {
+  "id": "minecraft:pumpkin_seeds",
+  "label": "Hạt bí ngô (hoặc tương đương)"
+ },
+ "#travelersbackpack:sleeping_bags": {
+  "id": "travelersbackpack:white_sleeping_bag",
+  "label": "Nhóm: sleeping bags"
+ },
+ "#forge:bones": {
+  "id": "minecraft:bone",
+  "label": "Xương (hoặc tương đương)"
+ },
+ "#balm:black_dyes": {
+  "id": "minecraft:black_dye",
+  "label": "Bột nhuộm đen (hoặc tương đương)"
+ },
+ "#waystones:sharestone": {
+  "id": "waystones:sharestone",
+  "label": "Đá sẻ chia (hoặc cùng nhóm)"
+ },
+ "#balm:blue_dyes": {
+  "id": "minecraft:blue_dye",
+  "label": "Bột nhuộm xanh nước biển (hoặc tương đương)"
+ },
+ "#balm:purple_dyes": {
+  "id": "minecraft:purple_dye",
+  "label": "Bột nhuộm tím (hoặc tương đương)"
+ },
+ "#balm:gold_nuggets": {
+  "id": "minecraft:gold_nugget",
+  "label": "Hạt vàng (hoặc tương đương)"
+ },
+ "#balm:brown_dyes": {
+  "id": "minecraft:brown_dye",
+  "label": "Bột nhuộm nâu (hoặc tương đương)"
+ },
+ "#waystones:dyed_sharestone": {
+  "id": "waystones:white_sharestone",
+  "label": "Nhóm: dyed sharestone"
+ },
+ "#balm:cyan_dyes": {
+  "id": "minecraft:cyan_dye",
+  "label": "Bột nhuộm lục lam (hoặc tương đương)"
+ },
+ "#balm:gray_dyes": {
+  "id": "minecraft:gray_dye",
+  "label": "Bột nhuộm xám (hoặc tương đương)"
+ },
+ "#balm:green_dyes": {
+  "id": "minecraft:green_dye",
+  "label": "Bột nhuộm xanh lá cây (hoặc tương đương)"
+ },
+ "#balm:light_blue_dyes": {
+  "id": "minecraft:light_blue_dye",
+  "label": "Bột nhuộm xanh nhạt (hoặc tương đương)"
+ },
+ "#balm:light_gray_dyes": {
+  "id": "minecraft:light_gray_dye",
+  "label": "Bột nhuộm xám nhạt (hoặc tương đương)"
+ },
+ "#balm:lime_dyes": {
+  "id": "minecraft:lime_dye",
+  "label": "Bột nhuộm xanh lá mạ (hoặc tương đương)"
+ },
+ "#balm:magenta_dyes": {
+  "id": "minecraft:magenta_dye",
+  "label": "Bột nhuộm đỏ sậm (hoặc tương đương)"
+ },
+ "#balm:orange_dyes": {
+  "id": "minecraft:orange_dye",
+  "label": "Bột nhuộm cam (hoặc tương đương)"
+ },
+ "#balm:pink_dyes": {
+  "id": "minecraft:pink_dye",
+  "label": "Bột nhuộm hồng (hoặc tương đương)"
+ },
+ "#balm:red_dyes": {
+  "id": "minecraft:red_dye",
+  "label": "Bột nhuộm đỏ (hoặc tương đương)"
+ },
+ "#balm:emeralds": {
+  "id": "minecraft:emerald",
+  "label": "Ngọc lục bảo (hoặc tương đương)"
+ },
+ "#balm:white_dyes": {
+  "id": "minecraft:white_dye",
+  "label": "Bột nhuộm trắng (hoặc tương đương)"
+ },
+ "#balm:yellow_dyes": {
+  "id": "minecraft:yellow_dye",
+  "label": "Bột nhuộm vàng (hoặc tương đương)"
+ }
+}

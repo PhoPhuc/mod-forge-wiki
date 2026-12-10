@@ -1,0 +1,545 @@
+[
+ {
+  "id": "core/ballast",
+  "nameVi": "Ngọc Trấn áp",
+  "dim": [
+   "any"
+  ],
+  "unique": false,
+  "minRarity": null,
+  "lines": [
+   {
+    "cls": "Vũ khí nhẹ",
+    "text": "Sát thương +10"
+   },
+   {
+    "cls": "Vũ khí nặng",
+    "text": "Sát thương +13"
+   },
+   {
+    "cls": "Công cụ đào",
+    "text": "Độ bền +60%"
+   },
+   {
+    "cls": "Giáp thân",
+    "text": "Kháng đẩy lùi +0.7"
+   }
+  ]
+ },
+ {
+  "id": "core/brawlers",
+  "nameVi": "Ngọc Đấu sĩ",
+  "dim": [
+   "any"
+  ],
+  "unique": false,
+  "minRarity": null,
+  "lines": [
+   {
+    "cls": "Vũ khí nhẹ",
+    "text": "Tốc độ đánh +50%"
+   },
+   {
+    "cls": "Giáp thân",
+    "text": "Máu tối đa +10"
+   },
+   {
+    "cls": "Vũ khí nặng",
+    "text": "Xuyên giáp +14"
+   },
+   {
+    "cls": "Khiên",
+    "text": "Máu tối đa +30%"
+   }
+  ]
+ },
+ {
+  "id": "core/breach",
+  "nameVi": "Ngọc Đột phá",
+  "dim": [
+   "any"
+  ],
+  "unique": false,
+  "minRarity": null,
+  "lines": [
+   {
+    "cls": "Vũ khí nhẹ",
+    "text": "Xuyên giáp +5.5"
+   },
+   {
+    "cls": "Vũ khí nặng",
+    "text": "Phá giáp +0.25"
+   },
+   {
+    "cls": "Công cụ đào",
+    "text": "Tầm với khối +3"
+   },
+   {
+    "cls": "Vũ khí tầm xa",
+    "text": "Xuyên Bảo hộ +5"
+   }
+  ]
+ },
+ {
+  "id": "core/combatant",
+  "nameVi": "Ngọc của Chiến binh",
+  "dim": [
+   "any"
+  ],
+  "unique": true,
+  "minRarity": null,
+  "lines": [
+   {
+    "cls": "Vũ khí tầm xa",
+    "text": "Sát thương mũi tên +50%"
+   },
+   {
+    "cls": "Giáp thân",
+    "text": "Giảm sát thương vật lý 27.5%"
+   },
+   {
+    "cls": "Vũ khí cận chiến",
+    "text": "Độ bền +40%"
+   }
+  ]
+ },
+ {
+  "id": "core/guardian",
+  "nameVi": "Ngọc Hộ vệ",
+  "dim": [
+   "any"
+  ],
+  "unique": false,
+  "minRarity": null,
+  "lines": [
+   {
+    "cls": "Giáp thân",
+    "text": "Giáp +8"
+   },
+   {
+    "cls": "Vũ khí nhẹ",
+    "text": "Hút máu +0.3"
+   },
+   {
+    "cls": "Vũ khí nặng",
+    "text": "Hồi máu vượt mức +0.3"
+   },
+   {
+    "cls": "Khiên",
+    "text": "Giáp +45%"
+   }
+  ]
+ },
+ {
+  "id": "core/lightning",
+  "nameVi": "Ngọc Sấm sét",
+  "dim": [
+   "any"
+  ],
+  "unique": false,
+  "minRarity": null,
+  "lines": [
+   {
+    "cls": "Vũ khí tầm xa",
+    "text": "Vận tốc mũi tên +55%"
+   },
+   {
+    "cls": "Công cụ đào",
+    "text": "Tốc độ đào +0.5"
+   },
+   {
+    "cls": "Giáp dưới",
+    "text": "Tốc độ di chuyển +70%"
+   }
+  ]
+ },
+ {
+  "id": "core/lunar",
+  "nameVi": "Ngọc Mặt trăng",
+  "dim": [
+   "any"
+  ],
+  "unique": false,
+  "minRarity": null,
+  "lines": [
+   {
+    "cls": "Vũ khí nhẹ",
+    "text": "Sát thương băng +8"
+   },
+   {
+    "cls": "Giáp thân",
+    "text": "Trọng lực -104%"
+   },
+   {
+    "cls": "Giày",
+    "text": "Tốc độ bơi +80%"
+   }
+  ]
+ },
+ {
+  "id": "core/samurai",
+  "nameVi": "Ngọc của Samurai",
+  "dim": [
+   "any"
+  ],
+  "unique": true,
+  "minRarity": null,
+  "lines": [
+   {
+    "cls": "Vũ khí nhẹ hoặc tầm xa",
+    "text": "Tỉ lệ chí mạng +0.45"
+   },
+   {
+    "cls": "Vũ khí nặng",
+    "text": "Tỉ lệ chí mạng +0.65"
+   },
+   {
+    "cls": "Giáp dưới",
+    "text": "Tốc độ di chuyển +65%"
+   },
+   {
+    "cls": "Mũ",
+    "text": "Vận tốc mũi tên +50%"
+   },
+   {
+    "cls": "Khiên",
+    "text": "Tỉ lệ né tránh +0.1"
+   }
+  ]
+ },
+ {
+  "id": "core/slipstream",
+  "nameVi": "Ngọc Lướt gió",
+  "dim": [
+   "any"
+  ],
+  "unique": true,
+  "minRarity": null,
+  "lines": [
+   {
+    "cls": "Vũ khí tầm xa",
+    "text": "Tốc độ giương cung +60%"
+   },
+   {
+    "cls": "Công cụ đào",
+    "text": "Tốc độ đào +45%"
+   },
+   {
+    "cls": "Giày",
+    "text": "Tỉ lệ né tránh +0.15"
+   }
+  ]
+ },
+ {
+  "id": "core/solar",
+  "nameVi": "Ngọc Mặt trời",
+  "dim": [
+   "any"
+  ],
+  "unique": false,
+  "minRarity": null,
+  "lines": [
+   {
+    "cls": "Vũ khí nhẹ",
+    "text": "Sát thương lửa +8"
+   },
+   {
+    "cls": "Giáp thân",
+    "text": "Trọng lực +104%"
+   },
+   {
+    "cls": "Giày",
+    "text": "Độ cao bước chân +3"
+   }
+  ]
+ },
+ {
+  "id": "core/splendor",
+  "nameVi": "Ngọc Huy hoàng",
+  "dim": [
+   "any"
+  ],
+  "unique": false,
+  "minRarity": null,
+  "lines": [
+   {
+    "cls": "Giáp thân",
+    "text": "May mắn +6"
+   },
+   {
+    "cls": "Vũ khí hoặc Công cụ",
+    "text": "Kinh nghiệm nhận được +40%"
+   },
+   {
+    "cls": "Giày",
+    "text": "Tốc độ di chuyển +70%"
+   }
+  ]
+ },
+ {
+  "id": "core/tyrannical",
+  "nameVi": "Ngọc Bạo chúa",
+  "dim": [
+   "any"
+  ],
+  "unique": true,
+  "minRarity": null,
+  "lines": [
+   {
+    "cls": "Vũ khí nặng",
+    "text": "Sát thương theo máu hiện tại +0.25"
+   },
+   {
+    "cls": "Vũ khí nhẹ",
+    "text": "Đẩy lùi +3.5"
+   },
+   {
+    "cls": "Giáp thân",
+    "text": "Độ bền giáp +6"
+   },
+   {
+    "cls": "Khiên",
+    "text": "Độ bền giáp +42.5%"
+   },
+   {
+    "cls": "Vũ khí tầm xa",
+    "text": "Gây hiệu ứng Chảy máu"
+   }
+  ]
+ },
+ {
+  "id": "core/warlord",
+  "nameVi": "Ngọc của Lãnh chúa",
+  "dim": [
+   "any"
+  ],
+  "unique": false,
+  "minRarity": null,
+  "lines": [
+   {
+    "cls": "Vũ khí nhẹ hoặc tầm xa",
+    "text": "Sát thương chí mạng +0.3"
+   },
+   {
+    "cls": "Vũ khí nặng",
+    "text": "Sát thương chí mạng +0.4"
+   },
+   {
+    "cls": "Áo giáp",
+    "text": "Máu tối đa +30%"
+   },
+   {
+    "cls": "Mũ",
+    "text": "Sát thương +20%"
+   }
+  ]
+ },
+ {
+  "id": "overworld/earth",
+  "nameVi": "Ngọc của Đất mẹ",
+  "dim": [
+   "overworld"
+  ],
+  "unique": true,
+  "minRarity": "rare",
+  "lines": [
+   {
+    "cls": "Vũ khí cận chiến",
+    "text": "Cộng thêm phù phép Sắc bén +4 cấp (cần đã có phù phép đó)"
+   },
+   {
+    "cls": "Giáp thân",
+    "text": "Cộng thêm phù phép Bảo vệ +4 cấp (cần đã có phù phép đó)"
+   },
+   {
+    "cls": "Công cụ đào",
+    "text": "Cộng thêm phù phép May mắn +4 cấp (cần đã có phù phép đó)"
+   }
+  ]
+ },
+ {
+  "id": "overworld/royalty",
+  "nameVi": "Ngọc của Hoàng tộc",
+  "dim": [
+   "overworld"
+  ],
+  "unique": true,
+  "minRarity": "rare",
+  "lines": [
+   {
+    "cls": "Mũ",
+    "text": "Mọi chỉ số cơ bản +15%"
+   },
+   {
+    "cls": "Cuốc",
+    "text": "Đập Quặng Đồng có 40% cơ hội rơi ra Vàng thô thay thế."
+   },
+   {
+    "cls": "Vũ khí tầm xa",
+    "text": "Phá Bảo hộ +0.4, Tốc độ giương cung -65%"
+   },
+   {
+    "cls": "Khiên",
+    "text": "Giáp +50%, Độ bền giáp +30%, Tốc độ di chuyển -40%"
+   }
+  ]
+ },
+ {
+  "id": "the_end/endersurge",
+  "nameVi": "Ngọc Sóng Ender",
+  "dim": [
+   "the_end"
+  ],
+  "unique": true,
+  "minRarity": "epic",
+  "lines": [
+   {
+    "cls": "Mọi trang bị",
+    "text": "Cộng thêm +2 cấp cho MỌI phù phép đang có trên vật phẩm"
+   }
+  ]
+ },
+ {
+  "id": "the_end/mageslayer",
+  "nameVi": "Ngọc của Kẻ Diệt Pháp sư",
+  "dim": [
+   "the_end"
+  ],
+  "unique": true,
+  "minRarity": "epic",
+  "lines": [
+   {
+    "cls": "Vũ khí nhẹ",
+    "text": "Xuyên Bảo hộ +12, Xuyên giáp -35%"
+   },
+   {
+    "cls": "Vũ khí nặng",
+    "text": "Phá Bảo hộ +0.5, Phá giáp -35%"
+   },
+   {
+    "cls": "Mọi trang bị",
+    "text": "Tăng sát thương lên pháp sư/quái dùng phép 35%"
+   },
+   {
+    "cls": "Khiên",
+    "text": "Nhận hiệu ứng Kháng sát thương khi chặn đòn"
+   }
+  ]
+ },
+ {
+  "id": "the_nether/blood_lord",
+  "nameVi": "Ngọc của Huyết Vương Khát máu",
+  "dim": [
+   "the_nether"
+  ],
+  "unique": true,
+  "minRarity": "rare",
+  "lines": [
+   {
+    "cls": "Vũ khí nhẹ",
+    "text": "Hút máu +0.75"
+   },
+   {
+    "cls": "Vũ khí nặng",
+    "text": "Sát thương +50%, Máu tối đa -50%"
+   },
+   {
+    "cls": "Áo giáp",
+    "text": "Hồi máu nhận vào +0.5"
+   },
+   {
+    "cls": "Mọi trang bị",
+    "text": "Hy sinh 50% máu hiện có để bắn mũi tên sát thương x2.5 (hồi 30s)"
+   },
+   {
+    "cls": "Mọi trang bị",
+    "text": "Hút máu theo khối đào: hồi 65% (hồi chiêu 50s)"
+   }
+  ]
+ },
+ {
+  "id": "the_nether/inferno",
+  "nameVi": "Ngọc của Hỏa ngục Rực cháy",
+  "dim": [
+   "the_nether"
+  ],
+  "unique": true,
+  "minRarity": "rare",
+  "lines": [
+   {
+    "cls": "Vũ khí nặng",
+    "text": "Sát thương lửa +12.5"
+   },
+   {
+    "cls": "Vũ khí nhẹ",
+    "text": "Gây hiệu ứng Kích nổ"
+   },
+   {
+    "cls": "Áo giáp",
+    "text": "Cộng thêm phù phép Cuồng nộ Berserker +2 cấp"
+   },
+   {
+    "cls": "Công cụ đào",
+    "text": "Cộng thêm phù phép Hiệu suất +4 cấp"
+   },
+   {
+    "cls": "Mũ",
+    "text": "Sát thương lửa +90%"
+   }
+  ]
+ },
+ {
+  "id": "twilight/forest",
+  "nameVi": "Ngọc của Rừng Chạng Vạng",
+  "dim": [
+   "twilight_forest"
+  ],
+  "unique": true,
+  "minRarity": "rare",
+  "lines": [
+   {
+    "cls": "Vũ khí",
+    "text": "1.5% triệu hồi Yêu tinh kho báu khi đánh (hồi 240s)"
+   },
+   {
+    "cls": "Khiên",
+    "text": "Hồi máu nhận vào +40%, Tốc độ đánh -20%"
+   },
+   {
+    "cls": "Cuốc",
+    "text": "Hút quặng cùng loại quanh khối đào (hồi chiêu 12 tick)"
+   },
+   {
+    "cls": "Áo giáp",
+    "text": "Phá giáp +100%, Phá Bảo hộ -80%, Xuyên Bảo hộ -80%"
+   }
+  ]
+ },
+ {
+  "id": "twilight/queen",
+  "nameVi": "Ngọc của Nữ hoàng Băng giá",
+  "dim": [
+   "twilight_forest"
+  ],
+  "unique": true,
+  "minRarity": "rare",
+  "lines": [
+   {
+    "cls": "Áo giáp",
+    "text": "15% nhận khiên pháo đài khi bị đánh (hồi 240s)"
+   },
+   {
+    "cls": "Mũ",
+    "text": "Sát thương băng +90%"
+   },
+   {
+    "cls": "Vũ khí nặng",
+    "text": "Sát thương băng +12.5"
+   },
+   {
+    "cls": "Vũ khí tầm xa",
+    "text": "Gây hiệu ứng Đóng băng"
+   }
+  ]
+ }
+]

@@ -1,0 +1,420 @@
+[
+ {
+  "id": "apothic",
+  "title": "Apothic Attributes",
+  "mod": "attributeslib",
+  "note": "Chỉ số RPG bổ sung. Xem tổng hợp trong túi đồ.",
+  "list": [
+   {
+    "id": "attributeslib:draw_speed",
+    "name": "Tốc độ giương cung",
+    "desc": "Tốc độ giương vũ khí tầm xa như cung, nỏ hoặc đinh ba."
+   },
+   {
+    "id": "attributeslib:crit_chance",
+    "name": "Tỉ lệ chí mạng",
+    "desc": "Xác suất mọi sát thương bạn gây ra trở thành đòn chí mạng, gây thêm sát thương dựa trên Sát thương chí mạng."
+   },
+   {
+    "id": "attributeslib:crit_damage",
+    "name": "Sát thương chí mạng",
+    "desc": "Hệ số nhân sát thương cho đòn chí mạng, bao gồm cả đòn nhảy đánh mặc định."
+   },
+   {
+    "id": "attributeslib:cold_damage",
+    "name": "Sát thương băng",
+    "desc": "Sát thương phép thuật cộng thêm khi đánh cận chiến, đồng thời làm chậm kẻ địch trúng đòn."
+   },
+   {
+    "id": "attributeslib:fire_damage",
+    "name": "Sát thương lửa",
+    "desc": "Sát thương phép thuật cộng thêm khi đánh cận chiến, đồng thời thiêu đốt kẻ địch trúng đòn."
+   },
+   {
+    "id": "attributeslib:life_steal",
+    "name": "Hút máu",
+    "desc": "Phần trăm sát thương sau khi trừ giáp sẽ hồi máu cho bạn."
+   },
+   {
+    "id": "attributeslib:current_hp_damage",
+    "name": "Sát thương theo máu hiện tại",
+    "desc": "Sát thương vật lý cộng thêm khi đánh cận chiến, dựa trên lượng máu của mục tiêu."
+   },
+   {
+    "id": "attributeslib:overheal",
+    "name": "Hồi máu vượt mức",
+    "desc": "Phần trăm sát thương sau khi trừ giáp sẽ tạo cho bạn một lớp khiên hấp thụ."
+   },
+   {
+    "id": "attributeslib:mining_speed",
+    "name": "Tốc độ đào",
+    "desc": "Tốc độ đào khối của bạn so với bình thường."
+   },
+   {
+    "id": "attributeslib:arrow_damage",
+    "name": "Sát thương mũi tên",
+    "desc": "Hệ số nhân sát thương cho mũi tên. Đinh ba cũng được tính là mũi tên."
+   },
+   {
+    "id": "attributeslib:arrow_velocity",
+    "name": "Vận tốc mũi tên",
+    "desc": "Hệ số nhân tốc độ cho mũi tên. Sát thương mũi tên tỉ lệ thuận với vận tốc."
+   },
+   {
+    "id": "attributeslib:experience_gained",
+    "name": "Kinh nghiệm nhận được",
+    "desc": "Hệ số nhân lượng kinh nghiệm bạn nhận được khi phá khối và tiêu diệt quái."
+   },
+   {
+    "id": "attributeslib:healing_received",
+    "name": "Hồi máu nhận vào",
+    "desc": "Hệ số nhân cho mọi lượng hồi máu nhận vào."
+   },
+   {
+    "id": "attributeslib:armor_pierce",
+    "name": "Xuyên giáp",
+    "desc": "Giảm trực tiếp một lượng cố định vào chỉ số giáp của mục tiêu."
+   },
+   {
+    "id": "attributeslib:armor_shred",
+    "name": "Phá giáp",
+    "desc": "Giảm theo phần trăm vào chỉ số giáp của mục tiêu."
+   },
+   {
+    "id": "attributeslib:prot_pierce",
+    "name": "Xuyên Bảo hộ",
+    "desc": "Giảm trực tiếp một lượng cố định vào tổng điểm Bảo hộ của mục tiêu."
+   },
+   {
+    "id": "attributeslib:prot_shred",
+    "name": "Phá Bảo hộ",
+    "desc": "Giảm theo phần trăm vào tổng điểm Bảo hộ của mục tiêu."
+   },
+   {
+    "id": "attributeslib:dodge_chance",
+    "name": "Tỉ lệ né tránh",
+    "desc": "Xác suất né tránh một đòn đánh cận chiến hoặc đạn bắn."
+   },
+   {
+    "id": "attributeslib:elytra_flight",
+    "name": "Bay bằng cánh Elytra",
+    "desc": "Cho phép bạn bay như đang đeo cánh Elytra."
+   },
+   {
+    "id": "attributeslib:creative_flight",
+    "name": "Bay tự do",
+    "desc": "Cho phép bạn bay như đang ở chế độ Sáng tạo."
+   }
+  ]
+ },
+ {
+  "id": "base",
+  "title": "Chỉ số gốc của Minecraft và Forge",
+  "mod": "minecraft",
+  "note": "Có trong mọi bản chơi; Apotheosis đổi cách tính giáp và Bảo hộ.",
+  "list": [
+   {
+    "id": "minecraft:max_health",
+    "name": "Máu tối đa",
+    "desc": "Số điểm máu tối đa bạn có thể có."
+   },
+   {
+    "id": "minecraft:armor",
+    "name": "Giáp",
+    "desc": "Tăng khả năng giảm sát thương vật lý."
+   },
+   {
+    "id": "minecraft:armor_toughness",
+    "name": "Độ cứng giáp",
+    "desc": "Giảm hiệu quả xuyên giáp của kẻ địch."
+   },
+   {
+    "id": "minecraft:attack_damage",
+    "name": "Sát thương tấn công",
+    "desc": "Sát thương vật lý gây ra khi tung đòn đánh tụ lực đầy."
+   },
+   {
+    "id": "minecraft:attack_speed",
+    "name": "Tốc độ tấn công",
+    "desc": "Số đòn đánh tụ lực đầy bạn có thể thực hiện mỗi giây."
+   },
+   {
+    "id": "minecraft:attack_knockback",
+    "name": "Độ đẩy lùi khi tấn công",
+    "desc": "Khoảng cách đòn cận chiến đẩy lùi kẻ địch, tính bằng nửa khối."
+   },
+   {
+    "id": "minecraft:knockback_resistance",
+    "name": "Kháng đẩy lùi",
+    "desc": "Mức độ đẩy lùi bạn có thể bỏ qua."
+   },
+   {
+    "id": "minecraft:luck",
+    "name": "May mắn",
+    "desc": "Tăng khả năng xảy ra những điều may mắn."
+   },
+   {
+    "id": "minecraft:movement_speed",
+    "name": "Tốc độ di chuyển",
+    "desc": "Tốc độ di chuyển khi đi bộ."
+   },
+   {
+    "id": "forge:entity_reach",
+    "name": "Tầm với thực thể",
+    "desc": "Khoảng cách bạn có thể tương tác với thực thể, tính bằng khối."
+   },
+   {
+    "id": "forge:entity_gravity",
+    "name": "Trọng lực",
+    "desc": "Gia tốc rơi xuống mặt đất, tính bằng khối/giây²"
+   },
+   {
+    "id": "forge:name_tag_distance",
+    "name": "Khoảng cách thấy tên",
+    "desc": "Khoảng cách người chơi khác phải đứng gần để thấy tên của bạn."
+   },
+   {
+    "id": "forge:block_reach",
+    "name": "Tầm với khối",
+    "desc": "Khoảng cách bạn có thể tương tác với khối, tính bằng khối."
+   },
+   {
+    "id": "forge:step_height",
+    "name": "Chiều cao bước chân",
+    "desc": "Số khối bạn có thể bước lên mà không cần nhảy."
+   },
+   {
+    "id": "forge:swim_speed",
+    "name": "Tốc độ bơi",
+    "desc": "Tốc độ bơi của bạn so với bình thường."
+   },
+   {
+    "id": "bettercombat:attack_range",
+    "name": "Tầm đánh",
+    "desc": "Tầm đánh của vũ khí cận chiến theo Better Combat; mỗi vũ khí có tầm riêng."
+   }
+  ]
+ },
+ {
+  "id": "irons",
+  "title": "Iron's Spells 'n Spellbooks",
+  "mod": "irons_spellbooks",
+  "note": "Mana, sức mạnh và kháng cho từng hệ phép (Hỏa, Băng, Lôi, Thánh quang, Ender, Huyết, Triệu gọi, Tự nhiên, Cổ thần).",
+  "list": [
+   {
+    "id": "irons_spellbooks.max_mana",
+    "name": "Mana tối đa",
+    "desc": ""
+   },
+   {
+    "id": "irons_spellbooks.mana_regen",
+    "name": "Hồi phục Mana",
+    "desc": ""
+   },
+   {
+    "id": "irons_spellbooks.spell_power",
+    "name": "Sức mạnh phép thuật",
+    "desc": ""
+   },
+   {
+    "id": "irons_spellbooks.cast_time_reduction",
+    "name": "Giảm thời gian niệm phép",
+    "desc": ""
+   },
+   {
+    "id": "irons_spellbooks.cooldown_reduction",
+    "name": "Giảm hồi chiêu",
+    "desc": ""
+   },
+   {
+    "id": "irons_spellbooks.fire_magic_resist",
+    "name": "Kháng phép Hỏa",
+    "desc": ""
+   },
+   {
+    "id": "irons_spellbooks.ice_magic_resist",
+    "name": "Kháng phép Băng",
+    "desc": ""
+   },
+   {
+    "id": "irons_spellbooks.lightning_magic_resist",
+    "name": "Kháng phép Lôi",
+    "desc": ""
+   },
+   {
+    "id": "irons_spellbooks.holy_magic_resist",
+    "name": "Kháng phép Thánh quang",
+    "desc": ""
+   },
+   {
+    "id": "irons_spellbooks.ender_magic_resist",
+    "name": "Kháng phép Ender",
+    "desc": ""
+   },
+   {
+    "id": "irons_spellbooks.blood_magic_resist",
+    "name": "Kháng phép Huyết",
+    "desc": ""
+   },
+   {
+    "id": "irons_spellbooks.evocation_magic_resist",
+    "name": "Kháng phép Triệu gọi",
+    "desc": ""
+   },
+   {
+    "id": "irons_spellbooks.nature_magic_resist",
+    "name": "Kháng phép Tự nhiên",
+    "desc": ""
+   },
+   {
+    "id": "irons_spellbooks.eldritch_magic_resist",
+    "name": "Kháng phép Cổ thần",
+    "desc": ""
+   },
+   {
+    "id": "irons_spellbooks.fire_spell_power",
+    "name": "Sức mạnh phép Hỏa",
+    "desc": ""
+   },
+   {
+    "id": "irons_spellbooks.ice_spell_power",
+    "name": "Sức mạnh phép Băng",
+    "desc": ""
+   },
+   {
+    "id": "irons_spellbooks.lightning_spell_power",
+    "name": "Sức mạnh phép Lôi",
+    "desc": ""
+   },
+   {
+    "id": "irons_spellbooks.holy_spell_power",
+    "name": "Sức mạnh phép Thánh quang",
+    "desc": ""
+   },
+   {
+    "id": "irons_spellbooks.ender_spell_power",
+    "name": "Sức mạnh phép Ender",
+    "desc": ""
+   },
+   {
+    "id": "irons_spellbooks.blood_spell_power",
+    "name": "Sức mạnh phép Huyết",
+    "desc": ""
+   },
+   {
+    "id": "irons_spellbooks.evocation_spell_power",
+    "name": "Sức mạnh phép Triệu gọi",
+    "desc": ""
+   },
+   {
+    "id": "irons_spellbooks.nature_spell_power",
+    "name": "Sức mạnh phép Tự nhiên",
+    "desc": ""
+   },
+   {
+    "id": "irons_spellbooks.eldritch_spell_power",
+    "name": "Sức mạnh phép Cổ thần",
+    "desc": ""
+   },
+   {
+    "id": "irons_spellbooks.spell_resist",
+    "name": "Kháng phép thuật",
+    "desc": ""
+   },
+   {
+    "id": "irons_spellbooks.summon_damage",
+    "name": "Sát thương triệu hồi",
+    "desc": ""
+   },
+   {
+    "id": "irons_spellbooks.casting_movespeed",
+    "name": "Tốc độ di chuyển khi niệm phép",
+    "desc": ""
+   }
+  ]
+ },
+ {
+  "id": "roll",
+  "title": "Combat Roll",
+  "mod": "combatroll",
+  "note": "Tăng bằng phù phép Bước dài, Nhào lộn và Đa lộn né.",
+  "list": [
+   {
+    "id": "combat_roll.distance",
+    "name": "Khoảng cách lộn né",
+    "desc": ""
+   },
+   {
+    "id": "combat_roll.count",
+    "name": "Lượt lộn né thêm",
+    "desc": ""
+   },
+   {
+    "id": "combat_roll.recharge",
+    "name": "Tốc độ hồi lộn né",
+    "desc": ""
+   }
+  ]
+ },
+ {
+  "id": "mkp",
+  "title": "Skill Tree MKP",
+  "mod": "skilltreemkp",
+  "note": "Điều khiển điểm kỹ năng nhận từ sát thương gây ra.",
+  "list": [
+   {
+    "id": "skilltreemkp.multiplier",
+    "name": "Hệ số nhân",
+    "desc": ""
+   },
+   {
+    "id": "skilltreemkp.damage_dealt",
+    "name": "Sát thương gây ra",
+    "desc": ""
+   },
+   {
+    "id": "skilltreemkp.points",
+    "name": "Điểm",
+    "desc": ""
+   },
+   {
+    "id": "skilltreemkp.rampup",
+    "name": "Tăng dần",
+    "desc": ""
+   },
+   {
+    "id": "skilltreemkp.ramp_up_dmg",
+    "name": "Sát thương tăng dần",
+    "desc": ""
+   }
+  ]
+ },
+ {
+  "id": "weaponattr",
+  "title": "Vũ khí Cataclysm và Celestisynth",
+  "mod": "cataclysm",
+  "note": "Chỉ số riêng của hai mod vũ khí.",
+  "list": [
+   {
+    "id": "cataclysm.additional_critical_damage",
+    "name": "% Cộng thêm sát thương chí mạng",
+    "desc": ""
+   },
+   {
+    "id": "cataclysm.nature_heal",
+    "name": "% Nhận hồi máu Tự nhiên",
+    "desc": ""
+   },
+   {
+    "id": "celestisynth.celestial_damage",
+    "name": "Sát thương vũ khí Thiên thể",
+    "desc": ""
+   },
+   {
+    "id": "celestisynth.celestial_damage_reduction",
+    "name": "Giảm sát thương vũ khí Thiên thể",
+    "desc": ""
+   }
+  ]
+ }
+]
