@@ -13,6 +13,7 @@ export const loaders = {
   structures: () => import("./components/StructuresView"),
   recipes: () => import("./components/RecipesView"),
   patchouli: () => import("./components/PatchouliView"),
+  skilltree: () => import("./components/SkillTreeView"),
   tiers: () => import("./components/TierView"),
   faq: () => import("./components/FaqView"),
   progression: () => import("./components/ProgressionView"),

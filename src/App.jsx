@@ -17,9 +17,9 @@ import { views, prefetch, IDLE_PREFETCH } from "./routes";
 const AllModsView = views.mods, ModDetailView = views.mod, ItemCatalogView = views.items, ItemPageView = views.item,
   BossCompendiumView = views.bosses, ParticleLibraryView = views.particles, MechanicsView = views.mechanics,
   StructuresView = views.structures, RecipesView = views.recipes, PatchouliView = views.patchouli,
-  ProgressionView = views.progression, FaqView = views.faq, TierView = views.tiers, IconLab = views.iconlab;
+  ProgressionView = views.progression, FaqView = views.faq, TierView = views.tiers, SkillTreeView = views.skilltree, IconLab = views.iconlab;
 
-const TITLES = { home: "Trang chủ", mods: "Tất cả mod", items: "Danh mục vật phẩm", bosses: "Bách khoa Boss", particles: "Thư viện hạt", mechanics: "Cơ chế boss", structures: "Công trình và quần xã", recipes: "Công thức chế tạo", patchouli: "Sách Patchouli", progression: "Lộ trình chinh phục", faq: "Hỏi đáp & Tối ưu sức mạnh", tiers: "Tier và Thuộc tính" };
+const TITLES = { home: "Trang chủ", mods: "Tất cả mod", items: "Danh mục vật phẩm", bosses: "Bách khoa Boss", particles: "Thư viện hạt", mechanics: "Cơ chế boss", structures: "Công trình và quần xã", recipes: "Công thức chế tạo", patchouli: "Sách Patchouli", progression: "Lộ trình chinh phục", faq: "Hỏi đáp & Tối ưu sức mạnh", tiers: "Tier và Thuộc tính", skilltree: "Cây kỹ năng bị động" };
 
 function PageLoading() {
   return (
@@ -228,6 +228,7 @@ export default function App() {
             />
           )}
           {nav.route === "particles" && <ParticleLibraryView bosses={entitiesData} onNavigate={navigate} />}
+          {nav.route === "skilltree" && <SkillTreeView key={nav.arg1 || "skilltree"} initialTab={nav.arg1} onNavigate={navigate} itemsById={itemsById} />}
           {nav.route === "tiers" && <TierView key={nav.arg1 || "tiers"} initialTab={nav.arg1} onNavigate={navigate} itemsById={itemsById} bosses={entitiesData} />}
           {nav.route === "faq" && <FaqView key={nav.arg1 || "faq"} initialId={nav.arg1} onNavigate={navigate} itemsById={itemsById} bosses={entitiesData} />}
           {nav.route === "mechanics" && (

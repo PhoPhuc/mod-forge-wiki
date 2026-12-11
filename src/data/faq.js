@@ -155,7 +155,7 @@ const FAQ_BASE = [
       "Công thức bàn: Bàn rèn ở giữa; hàng trên 3 Thỏi sắt, hàng giữa 2 Thỏi vàng hai bên, hàng dưới 3 Thỏi đồng.",
       "Tẩm độc: vũ khí tẩm được tối đa 20 lần dùng; chú giải hiển thị còn bao nhiêu lần.",
     ],
-    tips: ["Tẩm độc hợp với vũ khí đánh nhanh vì độc tính theo số lần trúng."],
+    tips: ["Tẩm độc hợp với vũ khí đánh nhanh vì độc tính theo số lần trúng.", "Công thức tẩm độc và trộn thuốc đánh dấu cần kỹ năng mở khóa nhưng dữ liệu mod không có kỹ năng nào mở chúng, nên có thể cần datapack của gói."],
     links: [{ label: "Bàn chế tạo nâng cao", to: "item/skilltree:workbench" }],
     kw: "workbench poison weapon tẩm độc potion mixing trộn thuốc",
   },

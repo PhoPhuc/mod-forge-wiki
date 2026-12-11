@@ -6,6 +6,11 @@ import { m, modalBackdrop, modalPanel, Stagger, Item } from "../motion";
 import { normalizeText, stripSectionCodes } from "../utils/search";
 
 const PAGES = [
+  { to: "skilltree", q: "Hướng dẫn Cây kỹ năng bị động (Passive Skill Tree)", k: "cay ky nang bi dong passive skill tree huong dan diem ky nang" },
+  { to: "skilltree/hunter", q: "Cây Thợ săn: cung, giáp da, chiến lợi phẩm", k: "tho san hunter cung giap da cay ky nang" },
+  { to: "skilltree/alchemist", q: "Cây Nhà giả kim: thuốc, độc, phép thuật", k: "nha gia kim alchemist thuoc doc cay ky nang" },
+  { to: "skilltree/cook", q: "Cây Đầu bếp: tay không, ăn uống, câu cá", k: "dau bep cook tay khong an uong cau ca cay ky nang" },
+  { to: "skilltree/mkp", q: "Skill Tree MKP: điểm kỹ năng theo sát thương", k: "mkp mob kill points diem ky nang sat thuong skill tree" },
   { to: "tiers/ladder", q: "Bậc trong game: độ hiếm, ngọc, kệ sách, vũ khí", k: "tier bac bac trong game do hiem ladder rarity" },
   { to: "tiers/gem", q: "Tier list ngọc khảm", k: "tier list ngoc khảm xep hang gem" },
   { to: "tiers/weapon", q: "Tier list vũ khí theo giai đoạn game", k: "tier list vu khi xep hang weapon" },

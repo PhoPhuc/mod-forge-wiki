@@ -1686,3 +1686,18 @@ a.mc-btn { text-decoration: none; }
 @media (max-width: 560px) { .pg-stages, .st-tabs, .filter-bar[role="tablist"] { grid-template-columns: 1fr 1fr; } .pg-stages { grid-template-columns: 1fr; } }
 .st-tabs, .filter-bar[role="tablist"] { grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); }
 .filter-bar[role="group"] + .filter-bar[role="group"] { margin-top: 4px; }
+
+/* ── Hướng dẫn cây kỹ năng ── */
+.st-steps { margin: 8px 0 0; padding-left: 24px; display: flex; flex-direction: column; gap: 8px; color: var(--ink-secondary); font-size: 14.5px; line-height: 1.6; }
+.st-picks { list-style: none; margin: 8px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr)); gap: 8px; }
+.st-picks li { display: flex; flex-direction: column; gap: 4px; padding: 8px 12px; background: var(--bg-surface); border: 2px solid var(--border-strong); font-size: 13px; color: var(--ink-secondary); }
+.st-picks strong { color: var(--accent-warm); font-size: 14px; }
+.st-tools { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin: 8px 0; }
+.st-check { display: inline-flex; gap: 8px; align-items: center; font-size: 13px; color: var(--ink-secondary); cursor: pointer; }
+.st-table-wrap { overflow-x: auto; }
+.st-table td, .st-table th { vertical-align: top; text-align: left; }
+.st-table td:first-child { color: var(--ink-muted); width: 40px; }
+.st-faqs { margin: 8px 0 0; padding-left: 20px; display: flex; flex-direction: column; gap: 8px; font-size: 14px; }
+.st-items { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr)); gap: 12px; margin-top: 8px; }
+.st-item { display: flex; flex-direction: column; align-items: flex-start; gap: 8px; padding: 12px; background: var(--bg-surface); border: 2px solid var(--border-strong); font-size: 13.5px; color: var(--ink-secondary); }
+.st-item p { margin: 0; line-height: 1.55; }

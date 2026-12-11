@@ -19,7 +19,7 @@
     "name": "Tỉ lệ gây độc",
     "start": false,
     "effects": [
-     "5% gây Độc 1 (5 giây) lên kẻ địch"
+     "5% mỗi khi đánh trúng gây Độc 1 (5 giây) lên kẻ địch"
     ],
     "need": [
      "Giết nhện ít nhất 1 lần"
@@ -300,7 +300,7 @@
     "name": "Tỉ lệ gây chậm",
     "start": false,
     "effects": [
-     "2% gây Chậm 1 (5 giây) lên kẻ địch"
+     "2% mỗi khi đánh trúng gây Chậm 1 (5 giây) lên kẻ địch"
     ],
     "need": [],
     "links": [
@@ -339,7 +339,7 @@
     "name": "Tỉ lệ gây chậm",
     "start": false,
     "effects": [
-     "2% gây Chậm 1 (5 giây) lên kẻ địch"
+     "2% mỗi khi đánh trúng gây Chậm 1 (5 giây) lên kẻ địch"
     ],
     "need": [],
     "links": [
@@ -352,7 +352,7 @@
     "name": "Tỉ lệ gây độc",
     "start": false,
     "effects": [
-     "25% gây Độc 1 (5 giây) lên kẻ địch"
+     "25% mỗi khi đánh trúng gây Độc 1 (5 giây) lên kẻ địch"
     ],
     "need": [
      "Giết nhện ít nhất 3 lần"
@@ -395,7 +395,7 @@
     "name": "Tỉ lệ gây độc",
     "start": false,
     "effects": [
-     "70% gây Độc 1 (5 giây) lên kẻ địch"
+     "70% mỗi khi đánh trúng gây Độc 1 (5 giây) lên kẻ địch"
     ],
     "need": [
      "Giết nhện ít nhất 9 lần"
@@ -469,7 +469,7 @@
     "name": "Tỉ lệ gây chậm",
     "start": false,
     "effects": [
-     "2% gây Chậm 1 (5 giây) lên kẻ địch"
+     "2% mỗi khi đánh trúng gây Chậm 1 (5 giây) lên kẻ địch"
     ],
     "need": [],
     "links": [
@@ -667,7 +667,7 @@
     "name": "Tỉ lệ gây suy yếu",
     "start": false,
     "effects": [
-     "5% gây Yếu đuối 1 (5 giây) lên kẻ địch"
+     "5% mỗi khi đánh trúng gây Yếu đuối 1 (5 giây) lên kẻ địch"
     ],
     "need": [],
     "links": [
@@ -706,7 +706,7 @@
     "name": "Tỉ lệ gây Wither",
     "start": false,
     "effects": [
-     "5% gây Héo mòn 1 (5 giây) lên kẻ địch"
+     "5% mỗi khi đánh trúng gây Héo mòn 1 (5 giây) lên kẻ địch"
     ],
     "need": [],
     "links": [
@@ -745,7 +745,7 @@
     "name": "Tỉ lệ gây buồn nôn",
     "start": false,
     "effects": [
-     "5% gây Buồn nôn 1 (5 giây) lên kẻ địch"
+     "5% mỗi khi đánh trúng gây Buồn nôn 1 (5 giây) lên kẻ địch"
     ],
     "need": [],
     "links": [
@@ -761,7 +761,7 @@
      "Hồi 10 điểm máu mỗi 10 giây (tăng theo số hiệu ứng có lợi (mỗi 3 hiệu ứng))"
     ],
     "need": [
-     "đáp ứng điều kiện số lượng riêng"
+     "đang có ít nhất 3 hiệu ứng có lợi"
     ],
     "links": [
      "alchemist_53"
@@ -822,7 +822,7 @@
     "name": "Adrenalin",
     "start": false,
     "effects": [
-     "100% gây Tốc độ 1 (10 giây) lên bản thân"
+     "100% mỗi khi dùng thuốc gây Tốc độ 1 (10 giây) lên bản thân"
     ],
     "need": [],
     "links": []
@@ -1011,7 +1011,7 @@
     "name": "Cay!",
     "start": false,
     "effects": [
-     "15% gây Sức mạnh 1 (45 giây) lên bản thân"
+     "15% mỗi khi dùng thức ăn gây Sức mạnh 1 (45 giây) lên bản thân"
     ],
     "need": [],
     "links": [
@@ -1367,7 +1367,7 @@
     "name": "Tỉ lệ no bụng",
     "start": false,
     "effects": [
-     "5% gây No bụng 1 (30 giây) lên bản thân"
+     "5% mỗi khi dùng thức ăn gây No bụng 1 (30 giây) lên bản thân"
     ],
     "need": [],
     "links": [
@@ -1406,7 +1406,7 @@
     "name": "Tỉ lệ no bụng",
     "start": false,
     "effects": [
-     "5% gây No bụng 1 (30 giây) lên bản thân"
+     "5% mỗi khi dùng thức ăn gây No bụng 1 (30 giây) lên bản thân"
     ],
     "need": [],
     "links": [
@@ -1447,7 +1447,7 @@
     "name": "Tỉ lệ no bụng",
     "start": false,
     "effects": [
-     "5% gây No bụng 1 (30 giây) lên bản thân"
+     "5% mỗi khi dùng thức ăn gây No bụng 1 (30 giây) lên bản thân"
     ],
     "need": [],
     "links": [
@@ -1591,7 +1591,7 @@
     "name": "Núi cơ bắp",
     "start": false,
     "effects": [
-     "100% gây Tăng máu 1 (180 giây) lên bản thân"
+     "100% mỗi khi dùng thức ăn gây Tăng máu 1 (180 giây) lên bản thân"
     ],
     "need": [],
     "links": [
@@ -1639,7 +1639,7 @@
     "name": "Ngư dân vô hình",
     "start": false,
     "effects": [
-     "100% gây Tàng hình 1 (0 giây) lên bản thân"
+     "100% mỗi 1 giây gây Tàng hình 1 (0.6 giây) lên bản thân (khi đang câu cá)"
     ],
     "need": [],
     "links": []
@@ -1737,7 +1737,7 @@
     "name": "Tốc độ di chuyển khi bắn",
     "start": false,
     "effects": [
-     "Tốc độ đi khi ăn -2%"
+     "Tốc độ đi khi giương cung -2%"
     ],
     "need": [],
     "links": [
@@ -1776,7 +1776,7 @@
     "name": "Tốc độ di chuyển khi bắn",
     "start": false,
     "effects": [
-     "Tốc độ đi khi ăn -3%"
+     "Tốc độ đi khi giương cung -3%"
     ],
     "need": [],
     "links": [
@@ -1815,7 +1815,7 @@
     "name": "Tốc độ di chuyển khi bắn",
     "start": false,
     "effects": [
-     "Tốc độ đi khi ăn -4%"
+     "Tốc độ đi khi giương cung -4%"
     ],
     "need": [],
     "links": [
@@ -1854,7 +1854,7 @@
     "name": "Cung thủ tinh nhuệ",
     "start": false,
     "effects": [
-     "Tốc độ đi khi ăn -16%"
+     "Tốc độ đi khi giương cung -16%"
     ],
     "need": [],
     "links": [
@@ -2133,7 +2133,7 @@
     "name": "Mũi tên nặng",
     "start": false,
     "effects": [
-     "100% gây Chậm 1 (2 giây) lên kẻ địch"
+     "100% mỗi khi đánh trúng gây Chậm 1 (2 giây) lên kẻ địch"
     ],
     "need": [],
     "links": [
@@ -2292,7 +2292,7 @@
     "name": "Tốc độ bắn cung",
     "start": false,
     "effects": [
-     "Tốc độ dùng thức ăn +4%"
+     "Tốc độ giương cung +4%"
     ],
     "need": [],
     "links": [
@@ -2331,7 +2331,7 @@
     "name": "Tốc độ bắn cung",
     "start": false,
     "effects": [
-     "Tốc độ dùng thức ăn +5%"
+     "Tốc độ giương cung +5%"
     ],
     "need": [],
     "links": [
@@ -2370,7 +2370,7 @@
     "name": "Tốc độ bắn cung",
     "start": false,
     "effects": [
-     "Tốc độ dùng thức ăn +6%"
+     "Tốc độ giương cung +6%"
     ],
     "need": [],
     "links": [
@@ -2409,7 +2409,7 @@
     "name": "Bắn liên tục",
     "start": false,
     "effects": [
-     "Tốc độ dùng thức ăn +60%",
+     "Tốc độ giương cung +60%",
      "Sát thương chí mạng +10% với đạn bắn"
     ],
     "need": [],
@@ -2423,7 +2423,7 @@
     "name": "Nhào lộn",
     "start": false,
     "effects": [
-     "Sát thương nhận vào -95% (khi mặc đủ giáp da)"
+     "Sát thương rơi nhận vào -95% (khi mặc đủ giáp da)"
     ],
     "need": [],
     "links": [
@@ -2447,7 +2447,7 @@
     "name": "Giáp hai lớp",
     "start": false,
     "effects": [
-     "Sát thương nhận vào -15% (khi mặc đủ giáp da)"
+     "Sát thương đạn bắn nhận vào -15% (khi mặc đủ giáp da)"
     ],
     "need": [],
     "links": []

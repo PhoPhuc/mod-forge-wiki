@@ -6,6 +6,7 @@ const GROUPS = [
     { id: "home", label: "Trang chủ", icon: "grass_block_side", to: "home" },
     { id: "progression", label: "Lộ trình chinh phục", icon: "map", to: "progression" },
     { id: "bosses", label: "Bách khoa Boss", icon: "nether_star", to: "bosses" },
+    { id: "skilltree", label: "Cây kỹ năng bị động", icon: "nether_star", to: "skilltree" },
     { id: "tiers", label: "Tier & Thuộc tính", icon: "totem_of_undying", to: "tiers" },
     { id: "faq", label: "Hỏi đáp & Tối ưu", icon: "enchanted_book", to: "faq" },
   ] },
