@@ -4,6 +4,8 @@ import { STAGES as PROGRESSION_STAGES } from "../data/progression";
 import entities from "../data/entities.json";
 
 const KEY = "wiki_progress_v2";
+// One Minecraft texture per stage, in order; a stage past the list falls back to a map.
+const STAGE_ICON = ["crafting_table", "iron_sword", "enchanted_book", "amethyst", "deepslate", "diamond_sword", "nether_star", "ender_eye", "totem_of_undying", "emerald"];
 const load = () => { try { return JSON.parse(localStorage.getItem(KEY)) || {}; } catch { return {}; } };
 
 export default function ProgressionView({ onNavigate }) {
@@ -38,7 +40,7 @@ export default function ProgressionView({ onNavigate }) {
       <div className="pg-stages" role="group" aria-label="Giai đoạn">
         {PROGRESSION_STAGES.map((s, i) => (
           <button key={i} type="button" className="pg-kind" aria-pressed={cur === i} onClick={() => setCur(i)}>
-            {i + 1}. {short(s)} <small>{count(i)}/{s.goals.length}</small>
+            <img src={`./assets/ui/${STAGE_ICON[i] || "map"}.png`} alt="" width="28" height="28" className="sec-ico" /><span className="pg-stage-name"><b>{i + 1}</b>{short(s)}</span><small>{count(i)}/{s.goals.length}</small>
           </button>
         ))}
       </div>

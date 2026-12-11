@@ -1634,3 +1634,55 @@ a.mc-btn { text-decoration: none; }
 .pg-skills h3 { margin: 0 0 8px; font-size: 15px; color: var(--accent-warm); }
 @media (prefers-reduced-motion: reduce) { .pg-overall span { transition: none; } }
 .pg-goals .pg-goal { flex: 1 1 320px; }
+
+/* ---- One Minecraft button for every control on the content pages ----
+   Stone face, black 2px frame, bevel. Hover lifts the face and outlines it in gold,
+   pressed sinks it, selected turns it green with white text. Sizes: 44px minimum. */
+.mc-btn, .tab-btn, .pg-kind, .st-tab, .st-seg button, .st-chip:not(.static) {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  min-height: 44px; height: auto; padding: 0 16px; border-radius: 0;
+  background: var(--bg-elevated); color: var(--ink-primary);
+  border: 2px solid var(--border-strong); border-bottom-width: 2px; margin: 0;
+  box-shadow: inset 2px 2px 0 var(--bevel-hi), inset -2px -2px 0 var(--bevel-lo);
+  font-family: var(--font-sans); font-size: 14px; font-weight: 600; line-height: 1.2; text-align: center;
+  text-shadow: 1px 1px 0 rgba(0, 0, 0, 0.6);
+  cursor: pointer;
+  transition: background-color var(--dur-micro) ease, border-color var(--dur-micro) ease, transform var(--dur-micro) ease;
+}
+.mc-btn:hover, .tab-btn:hover, .pg-kind:hover, .st-tab:hover, .st-seg button:hover, .st-chip:not(.static):hover {
+  background: var(--bg-subtle); border-color: var(--accent-warm); color: var(--ink-primary);
+}
+.mc-btn:active, .tab-btn:active, .pg-kind:active, .st-tab:active, .st-seg button:active, .st-chip:not(.static):active {
+  transform: translateY(1px);
+  box-shadow: inset -2px -2px 0 var(--bevel-hi), inset 2px 2px 0 var(--bevel-lo);
+}
+.tab-btn.active, .pg-kind[aria-pressed="true"], .st-tab.on, .st-seg button.on, .st-chip.on, .mc-btn.active, .st-tab[aria-selected="true"] {
+  background: var(--btn-on); color: #fff; border-color: var(--border-strong);
+  box-shadow: inset 2px 2px 0 var(--btn-on-hi), inset -2px -2px 0 var(--btn-on-lo);
+}
+.tab-btn.active:hover, .pg-kind[aria-pressed="true"]:hover, .st-tab.on:hover, .st-seg button.on:hover, .st-chip.on:hover { background: var(--btn-on); border-color: var(--accent-warm); }
+.mc-btn:disabled { opacity: 0.55; cursor: not-allowed; transform: none; }
+.mc-btn .sec-ico, .tab-btn img, .pg-kind .sec-ico, .st-tab .sec-ico { width: 24px; height: 24px; margin: 0; flex: none; image-rendering: pixelated; }
+
+/* Groups: one row grammar. Primary groups (tablists) are equal-width tiles, secondary groups are compact wrapping rows. */
+.st-tabs, .filter-bar[role="tablist"] {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 8px;
+  border-bottom: none; padding: 0;
+}
+.st-tab, .filter-bar[role="tablist"] .tab-btn { min-height: 52px; font-size: 15px; width: 100%; margin: 0; }
+.st-tab-end { margin-left: 0; }
+.filter-bar[role="group"], .pg-kinds { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.st-seg { display: inline-flex; flex-wrap: wrap; gap: 8px; border: none; background: none; }
+.st-seg button + button { border-left: 2px solid var(--border-strong); }
+.st-chips { gap: 8px; }
+
+/* Roadmap: eight stages as equal tiles, icon on the left, count on the right. */
+.pg-stages { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 8px; }
+.pg-stages .pg-kind { justify-content: flex-start; min-height: 56px; text-align: left; padding: 0 12px; }
+.pg-stage-name { display: flex; align-items: baseline; gap: 8px; min-width: 0; flex: 1; font-size: 14px; }
+.pg-stage-name b { font-family: var(--font-mc); font-size: 22px; font-weight: 400; color: var(--accent-warm); }
+.pg-kind[aria-pressed="true"] .pg-stage-name b { color: #fff; }
+.pg-stages .pg-kind small { margin-left: auto; font-size: 13px; opacity: 1; font-weight: 600; }
+@media (max-width: 560px) { .pg-stages, .st-tabs, .filter-bar[role="tablist"] { grid-template-columns: 1fr 1fr; } .pg-stages { grid-template-columns: 1fr; } }
+.st-tabs, .filter-bar[role="tablist"] { grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); }
+.filter-bar[role="group"] + .filter-bar[role="group"] { margin-top: 4px; }

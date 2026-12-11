@@ -34,6 +34,9 @@
   --font-serif: "Newsreader", Georgia, serif;
   --font-mc: "VT323", var(--font-serif); /* Vietnamese-capable pixel face for large headings only. To try another: Tiny5 (chunkier) or Handjet, then change the family in index.html too. */
   --mc-text-shadow: rgba(0, 0, 0, 0.9); /* hard 1-pixel drop shadow under display headings, like in-game text */
+  --btn-on: #2f7a44; /* selected button face: white text on it is 5.6:1 */
+  --btn-on-hi: #4aa064;
+  --btn-on-lo: #1d4d2b;
   --font-sans: "Be Vietnam Pro", system-ui, -apple-system, sans-serif;
   --font-mono: "JetBrains Mono", ui-monospace, monospace;
 
