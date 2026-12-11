@@ -1,0 +1,2468 @@
+{
+ "alchemist": {
+  "name": "Nhà giả kim",
+  "skills": [
+   {
+    "id": "alchemist_1",
+    "n": 1,
+    "name": "Nhà giả kim",
+    "start": true,
+    "effects": [],
+    "need": [
+     "Chế Giá nấu thuốc ít nhất 1 lần"
+    ],
+    "links": []
+   },
+   {
+    "id": "alchemist_2",
+    "n": 2,
+    "name": "Tỉ lệ gây độc",
+    "start": false,
+    "effects": [
+     "5% gây Độc 1 (5 giây) lên kẻ địch"
+    ],
+    "need": [
+     "Giết nhện ít nhất 1 lần"
+    ],
+    "links": [
+     "alchemist_1"
+    ]
+   },
+   {
+    "id": "alchemist_3",
+    "n": 3,
+    "name": "Thời gian hiệu ứng có lợi",
+    "start": false,
+    "effects": [
+     "Thời gian hiệu ứng có lợi lên bản thân +5%"
+    ],
+    "need": [
+     "Uống thuốc ít nhất 3 lần"
+    ],
+    "links": [
+     "alchemist_1"
+    ]
+   },
+   {
+    "id": "alchemist_4",
+    "n": 4,
+    "name": "Sát thương đạn",
+    "start": false,
+    "effects": [
+     "Sát thương đạn bắn +5%"
+    ],
+    "need": [
+     "Ném thuốc ít nhất 1 lần"
+    ],
+    "links": [
+     "alchemist_1"
+    ]
+   },
+   {
+    "id": "alchemist_5",
+    "n": 5,
+    "name": "Thời gian hiệu ứng có hại",
+    "start": false,
+    "effects": [
+     "Thời gian hiệu ứng có hại lên kẻ địch +2%"
+    ],
+    "need": [],
+    "links": [
+     "alchemist_2"
+    ]
+   },
+   {
+    "id": "alchemist_6",
+    "n": 6,
+    "name": "Hồi máu nhận vào",
+    "start": false,
+    "effects": [
+     "Hồi máu nhận vào +5%"
+    ],
+    "need": [
+     "Chịu sát thương tổng cộng 200"
+    ],
+    "links": [
+     "alchemist_3"
+    ]
+   },
+   {
+    "id": "alchemist_7",
+    "n": 7,
+    "name": "Sát thương phép thuật",
+    "start": false,
+    "effects": [
+     "Sát thương phép thuật +3%"
+    ],
+    "need": [],
+    "links": [
+     "alchemist_4"
+    ]
+   },
+   {
+    "id": "alchemist_8",
+    "n": 8,
+    "name": "Thời gian hiệu ứng có hại",
+    "start": false,
+    "effects": [
+     "Thời gian hiệu ứng có hại lên kẻ địch +2%"
+    ],
+    "need": [],
+    "links": [
+     "alchemist_5"
+    ]
+   },
+   {
+    "id": "alchemist_9",
+    "n": 9,
+    "name": "Hồi máu nhận vào",
+    "start": false,
+    "effects": [
+     "Hồi máu nhận vào +7.5%"
+    ],
+    "need": [
+     "Chịu sát thương tổng cộng 400"
+    ],
+    "links": [
+     "alchemist_6"
+    ]
+   },
+   {
+    "id": "alchemist_10",
+    "n": 10,
+    "name": "Sát thương phép thuật",
+    "start": false,
+    "effects": [
+     "Sát thương phép thuật +6%"
+    ],
+    "need": [],
+    "links": [
+     "alchemist_7"
+    ]
+   },
+   {
+    "id": "alchemist_11",
+    "n": 11,
+    "name": "Thời gian hiệu ứng có hại",
+    "start": false,
+    "effects": [
+     "Thời gian hiệu ứng có hại lên kẻ địch +2%"
+    ],
+    "need": [],
+    "links": [
+     "alchemist_8"
+    ]
+   },
+   {
+    "id": "alchemist_12",
+    "n": 12,
+    "name": "Hồi máu nhận vào",
+    "start": false,
+    "effects": [
+     "Hồi máu nhận vào +10%"
+    ],
+    "need": [
+     "Chịu sát thương tổng cộng 600"
+    ],
+    "links": [
+     "alchemist_9"
+    ]
+   },
+   {
+    "id": "alchemist_13",
+    "n": 13,
+    "name": "Sát thương phép thuật",
+    "start": false,
+    "effects": [
+     "Sát thương phép thuật +9%"
+    ],
+    "need": [],
+    "links": [
+     "alchemist_10"
+    ]
+   },
+   {
+    "id": "alchemist_14",
+    "n": 14,
+    "name": "Nhiễm trùng sâu",
+    "start": false,
+    "effects": [
+     "Độc của bạn có thể giết chết mục tiêu"
+    ],
+    "need": [],
+    "links": [
+     "alchemist_11"
+    ]
+   },
+   {
+    "id": "alchemist_15",
+    "n": 15,
+    "name": "Phản ứng miễn dịch",
+    "start": false,
+    "effects": [
+     "Hồi 2% máu tối đa mỗi 1 giây"
+    ],
+    "need": [
+     "Chịu sát thương tổng cộng 1000"
+    ],
+    "links": [
+     "alchemist_12"
+    ]
+   },
+   {
+    "id": "alchemist_16",
+    "n": 16,
+    "name": "Trường phản phép",
+    "start": false,
+    "effects": [
+     "Thuốc ném của bạn không ảnh hưởng tới bạn"
+    ],
+    "need": [],
+    "links": [
+     "alchemist_13"
+    ]
+   },
+   {
+    "id": "alchemist_17",
+    "n": 17,
+    "name": "Sát thương đạn",
+    "start": false,
+    "effects": [
+     "Sát thương đạn bắn +7.5%"
+    ],
+    "need": [
+     "Ném thuốc ít nhất 9 lần"
+    ],
+    "links": [
+     "alchemist_4"
+    ]
+   },
+   {
+    "id": "alchemist_18",
+    "n": 18,
+    "name": "Sát thương đạn",
+    "start": false,
+    "effects": [
+     "Sát thương đạn bắn +10%"
+    ],
+    "need": [
+     "Ném thuốc ít nhất 30 lần"
+    ],
+    "links": [
+     "alchemist_17"
+    ]
+   },
+   {
+    "id": "alchemist_19",
+    "n": 19,
+    "name": "Thêm thuốc súng!",
+    "start": false,
+    "effects": [
+     "Bắn thêm một đạn (khi cầm thuốc)",
+     "Sát thương đạn bắn -20%"
+    ],
+    "need": [
+     "Ném thuốc ít nhất 60 lần"
+    ],
+    "links": [
+     "alchemist_18"
+    ]
+   },
+   {
+    "id": "alchemist_20",
+    "n": 20,
+    "name": "Máu tối đa",
+    "start": false,
+    "effects": [
+     "Máu tối đa +2"
+    ],
+    "need": [],
+    "links": [
+     "alchemist_27"
+    ]
+   },
+   {
+    "id": "alchemist_21",
+    "n": 21,
+    "name": "Tốc độ đạn",
+    "start": false,
+    "effects": [
+     "Tốc độ đạn +7%"
+    ],
+    "need": [],
+    "links": [
+     "alchemist_17"
+    ]
+   },
+   {
+    "id": "alchemist_22",
+    "n": 22,
+    "name": "Tỉ lệ gây chậm",
+    "start": false,
+    "effects": [
+     "2% gây Chậm 1 (5 giây) lên kẻ địch"
+    ],
+    "need": [],
+    "links": [
+     "alchemist_26"
+    ]
+   },
+   {
+    "id": "alchemist_23",
+    "n": 23,
+    "name": "Máu tối đa",
+    "start": false,
+    "effects": [
+     "Máu tối đa +2"
+    ],
+    "need": [],
+    "links": [
+     "alchemist_20"
+    ]
+   },
+   {
+    "id": "alchemist_24",
+    "n": 24,
+    "name": "Tốc độ đạn",
+    "start": false,
+    "effects": [
+     "Tốc độ đạn +9%"
+    ],
+    "need": [],
+    "links": [
+     "alchemist_21"
+    ]
+   },
+   {
+    "id": "alchemist_25",
+    "n": 25,
+    "name": "Tỉ lệ gây chậm",
+    "start": false,
+    "effects": [
+     "2% gây Chậm 1 (5 giây) lên kẻ địch"
+    ],
+    "need": [],
+    "links": [
+     "alchemist_22"
+    ]
+   },
+   {
+    "id": "alchemist_26",
+    "n": 26,
+    "name": "Tỉ lệ gây độc",
+    "start": false,
+    "effects": [
+     "25% gây Độc 1 (5 giây) lên kẻ địch"
+    ],
+    "need": [
+     "Giết nhện ít nhất 3 lần"
+    ],
+    "links": [
+     "alchemist_2"
+    ]
+   },
+   {
+    "id": "alchemist_27",
+    "n": 27,
+    "name": "Thời gian hiệu ứng có lợi",
+    "start": false,
+    "effects": [
+     "Thời gian hiệu ứng có lợi lên bản thân +7.5%"
+    ],
+    "need": [
+     "Uống thuốc ít nhất 15 lần"
+    ],
+    "links": [
+     "alchemist_3"
+    ]
+   },
+   {
+    "id": "alchemist_28",
+    "n": 28,
+    "name": "Máu tối đa",
+    "start": false,
+    "effects": [
+     "Máu tối đa +2"
+    ],
+    "need": [],
+    "links": [
+     "alchemist_23"
+    ]
+   },
+   {
+    "id": "alchemist_29",
+    "n": 29,
+    "name": "Tỉ lệ gây độc",
+    "start": false,
+    "effects": [
+     "70% gây Độc 1 (5 giây) lên kẻ địch"
+    ],
+    "need": [
+     "Giết nhện ít nhất 9 lần"
+    ],
+    "links": [
+     "alchemist_26"
+    ]
+   },
+   {
+    "id": "alchemist_30",
+    "n": 30,
+    "name": "Thời gian hiệu ứng có lợi",
+    "start": false,
+    "effects": [
+     "Thời gian hiệu ứng có lợi lên bản thân +10%"
+    ],
+    "need": [
+     "Uống thuốc ít nhất 45 lần"
+    ],
+    "links": [
+     "alchemist_27"
+    ]
+   },
+   {
+    "id": "alchemist_31",
+    "n": 31,
+    "name": "Tốc độ đạn",
+    "start": false,
+    "effects": [
+     "Tốc độ đạn +13%"
+    ],
+    "need": [],
+    "links": [
+     "alchemist_24"
+    ]
+   },
+   {
+    "id": "alchemist_32",
+    "n": 32,
+    "name": "Vượt miễn nhiễm",
+    "start": false,
+    "effects": [
+     "Độc gây được lên cả quái miễn nhiễm độc"
+    ],
+    "need": [
+     "Giết nhện ít nhất 27 lần"
+    ],
+    "links": [
+     "alchemist_29"
+    ]
+   },
+   {
+    "id": "alchemist_33",
+    "n": 33,
+    "name": "Quá liều",
+    "start": false,
+    "effects": [
+     "Thời gian hiệu ứng có lợi lên bản thân +100%",
+     "Tốc độ dùng thuốc -50%"
+    ],
+    "need": [
+     "Uống thuốc ít nhất 90 lần"
+    ],
+    "links": [
+     "alchemist_30"
+    ]
+   },
+   {
+    "id": "alchemist_34",
+    "n": 34,
+    "name": "Tỉ lệ gây chậm",
+    "start": false,
+    "effects": [
+     "2% gây Chậm 1 (5 giây) lên kẻ địch"
+    ],
+    "need": [],
+    "links": [
+     "alchemist_25"
+    ]
+   },
+   {
+    "id": "alchemist_35",
+    "n": 35,
+    "name": "Đột biến",
+    "start": false,
+    "effects": [
+     "Máu tối đa +2, tăng theo số hiệu ứng có lợi (mỗi 1 hiệu ứng)"
+    ],
+    "need": [],
+    "links": [
+     "alchemist_28"
+    ]
+   },
+   {
+    "id": "alchemist_36",
+    "n": 36,
+    "name": "Cú ném mạnh",
+    "start": false,
+    "effects": [
+     "Tốc độ đạn +21%"
+    ],
+    "need": [],
+    "links": [
+     "alchemist_31"
+    ]
+   },
+   {
+    "id": "alchemist_37",
+    "n": 37,
+    "name": "Tàn nhẫn",
+    "start": false,
+    "effects": [
+     "Thời gian hiệu ứng có hại lên kẻ địch +50%"
+    ],
+    "need": [],
+    "links": [
+     "alchemist_34"
+    ]
+   },
+   {
+    "id": "alchemist_38",
+    "n": 38,
+    "name": "Sát thương độc",
+    "start": false,
+    "effects": [
+     "Sát thương độc +5%"
+    ],
+    "need": [],
+    "links": [
+     "alchemist_29"
+    ]
+   },
+   {
+    "id": "alchemist_39",
+    "n": 39,
+    "name": "Tốc độ di chuyển",
+    "start": false,
+    "effects": [
+     "Tốc độ di chuyển +4% (khi đang có hiệu ứng)"
+    ],
+    "need": [],
+    "links": [
+     "alchemist_30"
+    ]
+   },
+   {
+    "id": "alchemist_40",
+    "n": 40,
+    "name": "Sát thương lửa",
+    "start": false,
+    "effects": [
+     "Sát thương lửa +3%"
+    ],
+    "need": [],
+    "links": [
+     "alchemist_18"
+    ]
+   },
+   {
+    "id": "alchemist_41",
+    "n": 41,
+    "name": "Sát thương độc",
+    "start": false,
+    "effects": [
+     "Sát thương độc +10%"
+    ],
+    "need": [],
+    "links": [
+     "alchemist_38"
+    ]
+   },
+   {
+    "id": "alchemist_42",
+    "n": 42,
+    "name": "Tốc độ di chuyển",
+    "start": false,
+    "effects": [
+     "Tốc độ di chuyển +5% (khi đang có hiệu ứng)"
+    ],
+    "need": [],
+    "links": [
+     "alchemist_39"
+    ]
+   },
+   {
+    "id": "alchemist_43",
+    "n": 43,
+    "name": "Sát thương lửa",
+    "start": false,
+    "effects": [
+     "Sát thương lửa +5%"
+    ],
+    "need": [],
+    "links": [
+     "alchemist_40"
+    ]
+   },
+   {
+    "id": "alchemist_44",
+    "n": 44,
+    "name": "Sát thương độc",
+    "start": false,
+    "effects": [
+     "Sát thương độc +15%"
+    ],
+    "need": [],
+    "links": [
+     "alchemist_41",
+     "alchemist_60"
+    ]
+   },
+   {
+    "id": "alchemist_45",
+    "n": 45,
+    "name": "Tốc độ di chuyển",
+    "start": false,
+    "effects": [
+     "Tốc độ di chuyển +6% (khi đang có hiệu ứng)"
+    ],
+    "need": [],
+    "links": [
+     "alchemist_42",
+     "alchemist_61"
+    ]
+   },
+   {
+    "id": "alchemist_46",
+    "n": 46,
+    "name": "Sát thương lửa",
+    "start": false,
+    "effects": [
+     "Sát thương lửa +7%"
+    ],
+    "need": [],
+    "links": [
+     "alchemist_43",
+     "alchemist_59"
+    ]
+   },
+   {
+    "id": "alchemist_47",
+    "n": 47,
+    "name": "Hồi máu từ thuốc",
+    "start": false,
+    "effects": [
+     "Hồi 1 điểm máu khi dùng thuốc"
+    ],
+    "need": [],
+    "links": [
+     "alchemist_33"
+    ]
+   },
+   {
+    "id": "alchemist_48",
+    "n": 48,
+    "name": "Tỉ lệ thêm đạn",
+    "start": false,
+    "effects": [
+     "Bắn thêm một đạn (5%)"
+    ],
+    "need": [],
+    "links": [
+     "alchemist_19"
+    ]
+   },
+   {
+    "id": "alchemist_49",
+    "n": 49,
+    "name": "Tỉ lệ gây suy yếu",
+    "start": false,
+    "effects": [
+     "5% gây Yếu đuối 1 (5 giây) lên kẻ địch"
+    ],
+    "need": [],
+    "links": [
+     "alchemist_32"
+    ]
+   },
+   {
+    "id": "alchemist_50",
+    "n": 50,
+    "name": "Hồi máu từ thuốc",
+    "start": false,
+    "effects": [
+     "Hồi 1 điểm máu khi dùng thuốc"
+    ],
+    "need": [],
+    "links": [
+     "alchemist_47"
+    ]
+   },
+   {
+    "id": "alchemist_51",
+    "n": 51,
+    "name": "Tỉ lệ thêm đạn",
+    "start": false,
+    "effects": [
+     "Bắn thêm một đạn (10%)"
+    ],
+    "need": [],
+    "links": [
+     "alchemist_48"
+    ]
+   },
+   {
+    "id": "alchemist_52",
+    "n": 52,
+    "name": "Tỉ lệ gây Wither",
+    "start": false,
+    "effects": [
+     "5% gây Héo mòn 1 (5 giây) lên kẻ địch"
+    ],
+    "need": [],
+    "links": [
+     "alchemist_49"
+    ]
+   },
+   {
+    "id": "alchemist_53",
+    "n": 53,
+    "name": "Hồi máu từ thuốc",
+    "start": false,
+    "effects": [
+     "Hồi 1 điểm máu khi dùng thuốc"
+    ],
+    "need": [],
+    "links": [
+     "alchemist_50"
+    ]
+   },
+   {
+    "id": "alchemist_54",
+    "n": 54,
+    "name": "Tỉ lệ thêm đạn",
+    "start": false,
+    "effects": [
+     "Bắn thêm một đạn (15%)"
+    ],
+    "need": [],
+    "links": [
+     "alchemist_51"
+    ]
+   },
+   {
+    "id": "alchemist_55",
+    "n": 55,
+    "name": "Tỉ lệ gây buồn nôn",
+    "start": false,
+    "effects": [
+     "5% gây Buồn nôn 1 (5 giây) lên kẻ địch"
+    ],
+    "need": [],
+    "links": [
+     "alchemist_52"
+    ]
+   },
+   {
+    "id": "alchemist_56",
+    "n": 56,
+    "name": "Tái sinh chi",
+    "start": false,
+    "effects": [
+     "Hồi 10 điểm máu mỗi 10 giây (tăng theo số hiệu ứng có lợi (mỗi 3 hiệu ứng))"
+    ],
+    "need": [
+     "đáp ứng điều kiện số lượng riêng"
+    ],
+    "links": [
+     "alchemist_53"
+    ]
+   },
+   {
+    "id": "alchemist_57",
+    "n": 57,
+    "name": "Bình đôi",
+    "start": false,
+    "effects": [
+     "Bắn thêm một đạn (khi cầm thuốc)",
+     "Sát thương đạn bắn -15%"
+    ],
+    "need": [],
+    "links": [
+     "alchemist_54"
+    ]
+   },
+   {
+    "id": "alchemist_58",
+    "n": 58,
+    "name": "Dịch bệnh lan tràn",
+    "start": false,
+    "effects": [
+     "Sát thương mọi loại +10%, tăng theo số hiệu ứng có hại (mỗi 1 hiệu ứng)"
+    ],
+    "need": [],
+    "links": [
+     "alchemist_55"
+    ]
+   },
+   {
+    "id": "alchemist_59",
+    "n": 59,
+    "name": "Thiêu rụi",
+    "start": false,
+    "effects": [
+     "Sát thương mọi loại +15% (khi mục tiêu đang cháy)"
+    ],
+    "need": [],
+    "links": []
+   },
+   {
+    "id": "alchemist_60",
+    "n": 60,
+    "name": "Tan chảy da thịt",
+    "start": false,
+    "effects": [
+     "Sát thương độc +70%"
+    ],
+    "need": [],
+    "links": []
+   },
+   {
+    "id": "alchemist_61",
+    "n": 61,
+    "name": "Adrenalin",
+    "start": false,
+    "effects": [
+     "100% gây Tốc độ 1 (10 giây) lên bản thân"
+    ],
+    "need": [],
+    "links": []
+   }
+  ]
+ },
+ "cook": {
+  "name": "Đầu bếp",
+  "skills": [
+   {
+    "id": "cook_1",
+    "n": 1,
+    "name": "Đầu bếp",
+    "start": true,
+    "effects": [],
+    "need": [
+     "Chế Lò nung ít nhất 1 lần"
+    ],
+    "links": []
+   },
+   {
+    "id": "cook_2",
+    "n": 2,
+    "name": "Sát thương tay không",
+    "start": false,
+    "effects": [
+     "Sát thương tấn công +2 (khi tay không)"
+    ],
+    "need": [
+     "Nấu Bò nướng ít nhất 5 lần"
+    ],
+    "links": [
+     "cook_1"
+    ]
+   },
+   {
+    "id": "cook_3",
+    "n": 3,
+    "name": "Tốc độ di chuyển khi ăn",
+    "start": false,
+    "effects": [
+     "Tốc độ đi khi ăn -10%"
+    ],
+    "need": [
+     "Nấu Cá tuyết nướng ít nhất 5 lần"
+    ],
+    "links": [
+     "cook_1"
+    ]
+   },
+   {
+    "id": "cook_4",
+    "n": 4,
+    "name": "Máu tối đa",
+    "start": false,
+    "effects": [
+     "Máu tối đa +1"
+    ],
+    "need": [
+     "Làm Bánh mì ít nhất 5 lần"
+    ],
+    "links": [
+     "cook_1"
+    ]
+   },
+   {
+    "id": "cook_5",
+    "n": 5,
+    "name": "Sát thương tấn công",
+    "start": false,
+    "effects": [
+     "Sát thương tấn công +3%"
+    ],
+    "need": [],
+    "links": [
+     "cook_2"
+    ]
+   },
+   {
+    "id": "cook_6",
+    "n": 6,
+    "name": "Tỉ lệ nhân đôi đồ câu được",
+    "start": false,
+    "effects": [
+     "5% nhân đôi chiến lợi phẩm từ câu cá"
+    ],
+    "need": [],
+    "links": [
+     "cook_3"
+    ]
+   },
+   {
+    "id": "cook_7",
+    "n": 7,
+    "name": "Hồi máu nhận vào",
+    "start": false,
+    "effects": [
+     "Hồi máu nhận vào +2%"
+    ],
+    "need": [],
+    "links": [
+     "cook_4"
+    ]
+   },
+   {
+    "id": "cook_8",
+    "n": 8,
+    "name": "Sát thương tấn công",
+    "start": false,
+    "effects": [
+     "Sát thương tấn công +3%"
+    ],
+    "need": [],
+    "links": [
+     "cook_5"
+    ]
+   },
+   {
+    "id": "cook_9",
+    "n": 9,
+    "name": "Tỉ lệ nhân đôi đồ câu được",
+    "start": false,
+    "effects": [
+     "5% nhân đôi chiến lợi phẩm từ câu cá"
+    ],
+    "need": [],
+    "links": [
+     "cook_6"
+    ]
+   },
+   {
+    "id": "cook_10",
+    "n": 10,
+    "name": "Hồi máu nhận vào",
+    "start": false,
+    "effects": [
+     "Hồi máu nhận vào +2%"
+    ],
+    "need": [],
+    "links": [
+     "cook_7"
+    ]
+   },
+   {
+    "id": "cook_11",
+    "n": 11,
+    "name": "Sát thương tấn công",
+    "start": false,
+    "effects": [
+     "Sát thương tấn công +3%"
+    ],
+    "need": [],
+    "links": [
+     "cook_8"
+    ]
+   },
+   {
+    "id": "cook_12",
+    "n": 12,
+    "name": "Tỉ lệ nhân đôi đồ câu được",
+    "start": false,
+    "effects": [
+     "5% nhân đôi chiến lợi phẩm từ câu cá"
+    ],
+    "need": [],
+    "links": [
+     "cook_9"
+    ]
+   },
+   {
+    "id": "cook_13",
+    "n": 13,
+    "name": "Hồi máu nhận vào",
+    "start": false,
+    "effects": [
+     "Hồi máu nhận vào +2%"
+    ],
+    "need": [],
+    "links": [
+     "cook_10"
+    ]
+   },
+   {
+    "id": "cook_14",
+    "n": 14,
+    "name": "Cay!",
+    "start": false,
+    "effects": [
+     "15% gây Sức mạnh 1 (45 giây) lên bản thân"
+    ],
+    "need": [],
+    "links": [
+     "cook_11"
+    ]
+   },
+   {
+    "id": "cook_15",
+    "n": 15,
+    "name": "Phước lành biển cả",
+    "start": false,
+    "effects": [
+     "May mắn +1 (khi đang câu cá)"
+    ],
+    "need": [],
+    "links": [
+     "cook_12"
+    ]
+   },
+   {
+    "id": "cook_16",
+    "n": 16,
+    "name": "Trao đổi chất tăng tốc",
+    "start": false,
+    "effects": [
+     "Hồi 1 điểm máu mỗi 1 giây (khi thanh đói trên 50%)"
+    ],
+    "need": [],
+    "links": [
+     "cook_13"
+    ]
+   },
+   {
+    "id": "cook_17",
+    "n": 17,
+    "name": "Máu tối đa",
+    "start": false,
+    "effects": [
+     "Máu tối đa +2"
+    ],
+    "need": [
+     "Làm Bánh mì ít nhất 15 lần"
+    ],
+    "links": [
+     "cook_4"
+    ]
+   },
+   {
+    "id": "cook_18",
+    "n": 18,
+    "name": "Máu tối đa",
+    "start": false,
+    "effects": [
+     "Máu tối đa +3"
+    ],
+    "need": [
+     "Làm Bánh mì ít nhất 45 lần"
+    ],
+    "links": [
+     "cook_17"
+    ]
+   },
+   {
+    "id": "cook_19",
+    "n": 19,
+    "name": "Chế độ ăn lành mạnh",
+    "start": false,
+    "effects": [
+     "Máu tối đa +10"
+    ],
+    "need": [
+     "Làm Bánh mì ít nhất 150 lần"
+    ],
+    "links": [
+     "cook_18"
+    ]
+   },
+   {
+    "id": "cook_20",
+    "n": 20,
+    "name": "Kinh nghiệm từ câu cá",
+    "start": false,
+    "effects": [
+     "Kinh nghiệm từ câu cá +5%"
+    ],
+    "need": [],
+    "links": []
+   },
+   {
+    "id": "cook_21",
+    "n": 21,
+    "name": "Hồi máu khi đánh trúng",
+    "start": false,
+    "effects": [
+     "Hồi 1 điểm máu khi đánh trúng"
+    ],
+    "need": [],
+    "links": [
+     "cook_17"
+    ]
+   },
+   {
+    "id": "cook_22",
+    "n": 22,
+    "name": "Sát thương cận chiến",
+    "start": false,
+    "effects": [
+     "Sát thương cận chiến +2%"
+    ],
+    "need": [],
+    "links": [
+     "cook_26"
+    ]
+   },
+   {
+    "id": "cook_23",
+    "n": 23,
+    "name": "Kinh nghiệm từ câu cá",
+    "start": false,
+    "effects": [
+     "Kinh nghiệm từ câu cá +5%"
+    ],
+    "need": [],
+    "links": [
+     "cook_20"
+    ]
+   },
+   {
+    "id": "cook_24",
+    "n": 24,
+    "name": "Hồi máu khi đánh trúng",
+    "start": false,
+    "effects": [
+     "Hồi 1 điểm máu khi đánh trúng"
+    ],
+    "need": [],
+    "links": [
+     "cook_21"
+    ]
+   },
+   {
+    "id": "cook_25",
+    "n": 25,
+    "name": "Sát thương cận chiến",
+    "start": false,
+    "effects": [
+     "Sát thương cận chiến +2%"
+    ],
+    "need": [],
+    "links": [
+     "cook_22"
+    ]
+   },
+   {
+    "id": "cook_26",
+    "n": 26,
+    "name": "Sát thương tay không",
+    "start": false,
+    "effects": [
+     "Sát thương tấn công +2 (khi tay không)"
+    ],
+    "need": [
+     "Nấu Bò nướng ít nhất 15 lần"
+    ],
+    "links": [
+     "cook_2"
+    ]
+   },
+   {
+    "id": "cook_27",
+    "n": 27,
+    "name": "Tốc độ di chuyển khi ăn",
+    "start": false,
+    "effects": [
+     "Tốc độ đi khi ăn -10%"
+    ],
+    "need": [
+     "Nấu Cá tuyết nướng ít nhất 15 lần"
+    ],
+    "links": [
+     "cook_3",
+     "cook_20"
+    ]
+   },
+   {
+    "id": "cook_28",
+    "n": 28,
+    "name": "Kinh nghiệm từ câu cá",
+    "start": false,
+    "effects": [
+     "Kinh nghiệm từ câu cá +5%"
+    ],
+    "need": [],
+    "links": [
+     "cook_23"
+    ]
+   },
+   {
+    "id": "cook_29",
+    "n": 29,
+    "name": "Sát thương tay không",
+    "start": false,
+    "effects": [
+     "Sát thương tấn công +2 (khi tay không)"
+    ],
+    "need": [
+     "Nấu Bò nướng ít nhất 45 lần"
+    ],
+    "links": [
+     "cook_26"
+    ]
+   },
+   {
+    "id": "cook_30",
+    "n": 30,
+    "name": "Tốc độ di chuyển khi ăn",
+    "start": false,
+    "effects": [
+     "Tốc độ đi khi ăn -10%"
+    ],
+    "need": [
+     "Nấu Cá tuyết nướng ít nhất 45 lần"
+    ],
+    "links": [
+     "cook_27"
+    ]
+   },
+   {
+    "id": "cook_31",
+    "n": 31,
+    "name": "Hồi máu khi đánh trúng",
+    "start": false,
+    "effects": [
+     "Hồi 1 điểm máu khi đánh trúng"
+    ],
+    "need": [],
+    "links": [
+     "cook_24"
+    ]
+   },
+   {
+    "id": "cook_32",
+    "n": 32,
+    "name": "Cú đấm nặng",
+    "start": false,
+    "effects": [
+     "Sát thương tấn công +5 (khi tay không)",
+     "Tốc độ tấn công -75% (khi tay không)"
+    ],
+    "need": [
+     "Nấu Bò nướng ít nhất 150 lần"
+    ],
+    "links": [
+     "cook_29"
+    ]
+   },
+   {
+    "id": "cook_33",
+    "n": 33,
+    "name": "Ăn vặt",
+    "start": false,
+    "effects": [
+     "Tốc độ đi khi ăn -70%"
+    ],
+    "need": [
+     "Nấu Cá tuyết nướng ít nhất 150 lần"
+    ],
+    "links": [
+     "cook_30"
+    ]
+   },
+   {
+    "id": "cook_34",
+    "n": 34,
+    "name": "Sát thương cận chiến",
+    "start": false,
+    "effects": [
+     "Sát thương cận chiến +2%"
+    ],
+    "need": [],
+    "links": [
+     "cook_25"
+    ]
+   },
+   {
+    "id": "cook_35",
+    "n": 35,
+    "name": "Ngư dân lão luyện",
+    "start": false,
+    "effects": [
+     "Kinh nghiệm từ câu cá +200%"
+    ],
+    "need": [],
+    "links": [
+     "cook_28"
+    ]
+   },
+   {
+    "id": "cook_36",
+    "n": 36,
+    "name": "Hút máu",
+    "start": false,
+    "effects": [
+     "Hồi 5 điểm máu khi hạ mục tiêu"
+    ],
+    "need": [],
+    "links": [
+     "cook_31"
+    ]
+   },
+   {
+    "id": "cook_37",
+    "n": 37,
+    "name": "Cơ thể khỏe mạnh",
+    "start": false,
+    "effects": [
+     "Sát thương cận chiến +1%, tăng theo máu tối đa"
+    ],
+    "need": [],
+    "links": [
+     "cook_34"
+    ]
+   },
+   {
+    "id": "cook_38",
+    "n": 38,
+    "name": "Tỉ lệ chí mạng tay không",
+    "start": false,
+    "effects": [
+     "Tỉ lệ chí mạng +5% (khi tay không)"
+    ],
+    "need": [],
+    "links": [
+     "cook_29"
+    ]
+   },
+   {
+    "id": "cook_39",
+    "n": 39,
+    "name": "Sát thương nhận khi câu cá",
+    "start": false,
+    "effects": [
+     "Sát thương nhận vào -5% (khi đang câu cá)"
+    ],
+    "need": [],
+    "links": [
+     "cook_30"
+    ]
+   },
+   {
+    "id": "cook_40",
+    "n": 40,
+    "name": "Tỉ lệ no bụng",
+    "start": false,
+    "effects": [
+     "5% gây No bụng 1 (30 giây) lên bản thân"
+    ],
+    "need": [],
+    "links": [
+     "cook_18"
+    ]
+   },
+   {
+    "id": "cook_41",
+    "n": 41,
+    "name": "Tỉ lệ chí mạng tay không",
+    "start": false,
+    "effects": [
+     "Tỉ lệ chí mạng +5% (khi tay không)"
+    ],
+    "need": [],
+    "links": [
+     "cook_38"
+    ]
+   },
+   {
+    "id": "cook_42",
+    "n": 42,
+    "name": "Sát thương nhận khi câu cá",
+    "start": false,
+    "effects": [
+     "Sát thương nhận vào -5% (khi đang câu cá)"
+    ],
+    "need": [],
+    "links": [
+     "cook_39"
+    ]
+   },
+   {
+    "id": "cook_43",
+    "n": 43,
+    "name": "Tỉ lệ no bụng",
+    "start": false,
+    "effects": [
+     "5% gây No bụng 1 (30 giây) lên bản thân"
+    ],
+    "need": [],
+    "links": [
+     "cook_40"
+    ]
+   },
+   {
+    "id": "cook_44",
+    "n": 44,
+    "name": "Tỉ lệ chí mạng tay không",
+    "start": false,
+    "effects": [
+     "Tỉ lệ chí mạng +5% (khi tay không)"
+    ],
+    "need": [],
+    "links": [
+     "cook_41",
+     "cook_60"
+    ]
+   },
+   {
+    "id": "cook_45",
+    "n": 45,
+    "name": "Sát thương nhận khi câu cá",
+    "start": false,
+    "effects": [
+     "Sát thương nhận vào -5% (khi đang câu cá)"
+    ],
+    "need": [],
+    "links": [
+     "cook_42",
+     "cook_61"
+    ]
+   },
+   {
+    "id": "cook_46",
+    "n": 46,
+    "name": "Tỉ lệ no bụng",
+    "start": false,
+    "effects": [
+     "5% gây No bụng 1 (30 giây) lên bản thân"
+    ],
+    "need": [],
+    "links": [
+     "cook_43",
+     "cook_59"
+    ]
+   },
+   {
+    "id": "cook_47",
+    "n": 47,
+    "name": "Tốc độ ăn",
+    "start": false,
+    "effects": [
+     "Tốc độ dùng thức ăn +8%"
+    ],
+    "need": [],
+    "links": [
+     "cook_33"
+    ]
+   },
+   {
+    "id": "cook_48",
+    "n": 48,
+    "name": "Hồi máu từ thức ăn",
+    "start": false,
+    "effects": [
+     "Hồi 1 điểm máu khi dùng thức ăn"
+    ],
+    "need": [],
+    "links": [
+     "cook_19"
+    ]
+   },
+   {
+    "id": "cook_49",
+    "n": 49,
+    "name": "Tốc độ đánh tay không",
+    "start": false,
+    "effects": [
+     "Tốc độ tấn công +4% (khi tay không)"
+    ],
+    "need": [],
+    "links": [
+     "cook_32"
+    ]
+   },
+   {
+    "id": "cook_50",
+    "n": 50,
+    "name": "Tốc độ ăn",
+    "start": false,
+    "effects": [
+     "Tốc độ dùng thức ăn +8%"
+    ],
+    "need": [],
+    "links": [
+     "cook_47"
+    ]
+   },
+   {
+    "id": "cook_51",
+    "n": 51,
+    "name": "Hồi máu từ thức ăn",
+    "start": false,
+    "effects": [
+     "Hồi 1 điểm máu khi dùng thức ăn"
+    ],
+    "need": [],
+    "links": [
+     "cook_48"
+    ]
+   },
+   {
+    "id": "cook_52",
+    "n": 52,
+    "name": "Tốc độ đánh tay không",
+    "start": false,
+    "effects": [
+     "Tốc độ tấn công +5% (khi tay không)"
+    ],
+    "need": [],
+    "links": [
+     "cook_49"
+    ]
+   },
+   {
+    "id": "cook_53",
+    "n": 53,
+    "name": "Tốc độ ăn",
+    "start": false,
+    "effects": [
+     "Tốc độ dùng thức ăn +8%"
+    ],
+    "need": [],
+    "links": [
+     "cook_50"
+    ]
+   },
+   {
+    "id": "cook_54",
+    "n": 54,
+    "name": "Hồi máu từ thức ăn",
+    "start": false,
+    "effects": [
+     "Hồi 1 điểm máu khi dùng thức ăn"
+    ],
+    "need": [],
+    "links": [
+     "cook_51"
+    ]
+   },
+   {
+    "id": "cook_55",
+    "n": 55,
+    "name": "Tốc độ đánh tay không",
+    "start": false,
+    "effects": [
+     "Tốc độ tấn công +6% (khi tay không)"
+    ],
+    "need": [],
+    "links": [
+     "cook_52"
+    ]
+   },
+   {
+    "id": "cook_56",
+    "n": 56,
+    "name": "Thuận cả hai tay",
+    "start": false,
+    "effects": [
+     "Tốc độ dùng thức ăn +10%"
+    ],
+    "need": [],
+    "links": [
+     "cook_53"
+    ]
+   },
+   {
+    "id": "cook_57",
+    "n": 57,
+    "name": "Núi cơ bắp",
+    "start": false,
+    "effects": [
+     "100% gây Tăng máu 1 (180 giây) lên bản thân"
+    ],
+    "need": [],
+    "links": [
+     "cook_54"
+    ]
+   },
+   {
+    "id": "cook_58",
+    "n": 58,
+    "name": "Nắm đấm sắt",
+    "start": false,
+    "effects": [
+     "Đẩy lùi khi tấn công +5 (khi tay không)"
+    ],
+    "need": [],
+    "links": [
+     "cook_55"
+    ]
+   },
+   {
+    "id": "cook_59",
+    "n": 59,
+    "name": "Thoải mái",
+    "start": false,
+    "effects": [
+     "Hồi máu nhận vào +20% (khi có hiệu ứng No bụng)"
+    ],
+    "need": [],
+    "links": []
+   },
+   {
+    "id": "cook_60",
+    "n": 60,
+    "name": "Vũ khí sống",
+    "start": false,
+    "effects": [
+     "Sát thương chí mạng +50% (khi tay không)"
+    ],
+    "need": [],
+    "links": []
+   },
+   {
+    "id": "cook_61",
+    "n": 61,
+    "name": "Ngư dân vô hình",
+    "start": false,
+    "effects": [
+     "100% gây Tàng hình 1 (0 giây) lên bản thân"
+    ],
+    "need": [],
+    "links": []
+   }
+  ]
+ },
+ "hunter": {
+  "name": "Thợ săn",
+  "skills": [
+   {
+    "id": "hunter_1",
+    "n": 1,
+    "name": "Thợ săn",
+    "start": true,
+    "effects": [],
+    "need": [
+     "Chế Cung ít nhất 1 lần"
+    ],
+    "links": []
+   },
+   {
+    "id": "hunter_2",
+    "n": 2,
+    "name": "Độ bền giáp da",
+    "start": false,
+    "effects": [
+     "5% không hao độ bền giáp da"
+    ],
+    "need": [
+     "Chế Áo giáp da ít nhất 1 lần"
+    ],
+    "links": [
+     "hunter_1"
+    ]
+   },
+   {
+    "id": "hunter_3",
+    "n": 3,
+    "name": "Nhân đôi đồ rơi từ quái vật",
+    "start": false,
+    "effects": [
+     "4% nhân đôi chiến lợi phẩm từ quái rơi"
+    ],
+    "need": [
+     "Hạ quái tổng cộng 10"
+    ],
+    "links": [
+     "hunter_1"
+    ]
+   },
+   {
+    "id": "hunter_4",
+    "n": 4,
+    "name": "Tốc độ đạn",
+    "start": false,
+    "effects": [
+     "Tốc độ đạn +2% (khi cầm cung)"
+    ],
+    "need": [
+     "Chế Cung ít nhất 10 lần"
+    ],
+    "links": [
+     "hunter_1"
+    ]
+   },
+   {
+    "id": "hunter_5",
+    "n": 5,
+    "name": "Giáp",
+    "start": false,
+    "effects": [
+     "Giáp +4 (khi mặc đủ giáp da)"
+    ],
+    "need": [],
+    "links": [
+     "hunter_2"
+    ]
+   },
+   {
+    "id": "hunter_6",
+    "n": 6,
+    "name": "Tỉ lệ thu hồi mũi tên",
+    "start": false,
+    "effects": [
+     "Thu hồi mũi tên +5%"
+    ],
+    "need": [],
+    "links": [
+     "hunter_3"
+    ]
+   },
+   {
+    "id": "hunter_7",
+    "n": 7,
+    "name": "Tốc độ di chuyển khi bắn",
+    "start": false,
+    "effects": [
+     "Tốc độ đi khi ăn -2%"
+    ],
+    "need": [],
+    "links": [
+     "hunter_4"
+    ]
+   },
+   {
+    "id": "hunter_8",
+    "n": 8,
+    "name": "Giáp",
+    "start": false,
+    "effects": [
+     "Giáp +4 (khi mặc đủ giáp da)"
+    ],
+    "need": [],
+    "links": [
+     "hunter_5"
+    ]
+   },
+   {
+    "id": "hunter_9",
+    "n": 9,
+    "name": "Tỉ lệ thu hồi mũi tên",
+    "start": false,
+    "effects": [
+     "Thu hồi mũi tên +5%"
+    ],
+    "need": [],
+    "links": [
+     "hunter_6"
+    ]
+   },
+   {
+    "id": "hunter_10",
+    "n": 10,
+    "name": "Tốc độ di chuyển khi bắn",
+    "start": false,
+    "effects": [
+     "Tốc độ đi khi ăn -3%"
+    ],
+    "need": [],
+    "links": [
+     "hunter_7"
+    ]
+   },
+   {
+    "id": "hunter_11",
+    "n": 11,
+    "name": "Giáp",
+    "start": false,
+    "effects": [
+     "Giáp +4 (khi mặc đủ giáp da)"
+    ],
+    "need": [],
+    "links": [
+     "hunter_8"
+    ]
+   },
+   {
+    "id": "hunter_12",
+    "n": 12,
+    "name": "Tỉ lệ thu hồi mũi tên",
+    "start": false,
+    "effects": [
+     "Thu hồi mũi tên +5%"
+    ],
+    "need": [],
+    "links": [
+     "hunter_9"
+    ]
+   },
+   {
+    "id": "hunter_13",
+    "n": 13,
+    "name": "Tốc độ di chuyển khi bắn",
+    "start": false,
+    "effects": [
+     "Tốc độ đi khi ăn -4%"
+    ],
+    "need": [],
+    "links": [
+     "hunter_10"
+    ]
+   },
+   {
+    "id": "hunter_14",
+    "n": 14,
+    "name": "Da thuộc",
+    "start": false,
+    "effects": [
+     "Độ cứng giáp +4 (khi mặc đủ giáp da)"
+    ],
+    "need": [],
+    "links": [
+     "hunter_11"
+    ]
+   },
+   {
+    "id": "hunter_15",
+    "n": 15,
+    "name": "Phát bắn thận trọng",
+    "start": false,
+    "effects": [
+     "Thu hồi mũi tên +80%"
+    ],
+    "need": [],
+    "links": [
+     "hunter_12"
+    ]
+   },
+   {
+    "id": "hunter_16",
+    "n": 16,
+    "name": "Cung thủ tinh nhuệ",
+    "start": false,
+    "effects": [
+     "Tốc độ đi khi ăn -16%"
+    ],
+    "need": [],
+    "links": [
+     "hunter_13"
+    ]
+   },
+   {
+    "id": "hunter_17",
+    "n": 17,
+    "name": "Tốc độ đạn",
+    "start": false,
+    "effects": [
+     "Tốc độ đạn +3% (khi cầm cung)"
+    ],
+    "need": [
+     "Chế Cung ít nhất 25 lần"
+    ],
+    "links": [
+     "hunter_4"
+    ]
+   },
+   {
+    "id": "hunter_18",
+    "n": 18,
+    "name": "Tốc độ đạn",
+    "start": false,
+    "effects": [
+     "Tốc độ đạn +5% (khi cầm cung)"
+    ],
+    "need": [
+     "Chế Cung ít nhất 75 lần"
+    ],
+    "links": [
+     "hunter_17"
+    ]
+   },
+   {
+    "id": "hunter_19",
+    "n": 19,
+    "name": "Phát bắn xuyên thấu",
+    "start": false,
+    "effects": [
+     "Tốc độ đạn +25% (khi cầm cung)",
+     "Sát thương đạn bắn -5%"
+    ],
+    "need": [
+     "Chế Cung ít nhất 250 lần"
+    ],
+    "links": [
+     "hunter_18"
+    ]
+   },
+   {
+    "id": "hunter_20",
+    "n": 20,
+    "name": "Kinh nghiệm từ quái vật",
+    "start": false,
+    "effects": [
+     "Kinh nghiệm từ giết quái +5%"
+    ],
+    "need": [],
+    "links": [
+     "hunter_27"
+    ]
+   },
+   {
+    "id": "hunter_21",
+    "n": 21,
+    "name": "Sát thương đạn chí mạng",
+    "start": false,
+    "effects": [
+     "Sát thương chí mạng +2% với đạn bắn"
+    ],
+    "need": [],
+    "links": [
+     "hunter_17"
+    ]
+   },
+   {
+    "id": "hunter_22",
+    "n": 22,
+    "name": "Tốc độ di chuyển",
+    "start": false,
+    "effects": [
+     "Tốc độ di chuyển +4% (khi mặc đủ giáp da)"
+    ],
+    "need": [],
+    "links": [
+     "hunter_26"
+    ]
+   },
+   {
+    "id": "hunter_23",
+    "n": 23,
+    "name": "Kinh nghiệm từ quái vật",
+    "start": false,
+    "effects": [
+     "Kinh nghiệm từ giết quái +5%"
+    ],
+    "need": [],
+    "links": [
+     "hunter_20"
+    ]
+   },
+   {
+    "id": "hunter_24",
+    "n": 24,
+    "name": "Sát thương đạn chí mạng",
+    "start": false,
+    "effects": [
+     "Sát thương chí mạng +2% với đạn bắn"
+    ],
+    "need": [],
+    "links": [
+     "hunter_21"
+    ]
+   },
+   {
+    "id": "hunter_25",
+    "n": 25,
+    "name": "Tốc độ di chuyển",
+    "start": false,
+    "effects": [
+     "Tốc độ di chuyển +4% (khi mặc đủ giáp da)"
+    ],
+    "need": [],
+    "links": [
+     "hunter_22"
+    ]
+   },
+   {
+    "id": "hunter_26",
+    "n": 26,
+    "name": "Độ bền giáp da",
+    "start": false,
+    "effects": [
+     "10% không hao độ bền giáp da"
+    ],
+    "need": [
+     "Chế Áo giáp da ít nhất 2 lần"
+    ],
+    "links": [
+     "hunter_2"
+    ]
+   },
+   {
+    "id": "hunter_27",
+    "n": 27,
+    "name": "Nhân đôi đồ rơi từ quái vật",
+    "start": false,
+    "effects": [
+     "5% nhân đôi chiến lợi phẩm từ quái rơi"
+    ],
+    "need": [
+     "Hạ quái tổng cộng 50"
+    ],
+    "links": [
+     "hunter_3"
+    ]
+   },
+   {
+    "id": "hunter_28",
+    "n": 28,
+    "name": "Kinh nghiệm từ quái vật",
+    "start": false,
+    "effects": [
+     "Kinh nghiệm từ giết quái +5%"
+    ],
+    "need": [],
+    "links": [
+     "hunter_23"
+    ]
+   },
+   {
+    "id": "hunter_29",
+    "n": 29,
+    "name": "Độ bền giáp da",
+    "start": false,
+    "effects": [
+     "15% không hao độ bền giáp da"
+    ],
+    "need": [
+     "Chế Áo giáp da ít nhất 3 lần"
+    ],
+    "links": [
+     "hunter_26"
+    ]
+   },
+   {
+    "id": "hunter_30",
+    "n": 30,
+    "name": "Nhân đôi đồ rơi từ quái vật",
+    "start": false,
+    "effects": [
+     "6% nhân đôi chiến lợi phẩm từ quái rơi"
+    ],
+    "need": [
+     "Hạ quái tổng cộng 100"
+    ],
+    "links": [
+     "hunter_27"
+    ]
+   },
+   {
+    "id": "hunter_31",
+    "n": 31,
+    "name": "Sát thương đạn chí mạng",
+    "start": false,
+    "effects": [
+     "Sát thương chí mạng +2% với đạn bắn"
+    ],
+    "need": [],
+    "links": [
+     "hunter_24"
+    ]
+   },
+   {
+    "id": "hunter_32",
+    "n": 32,
+    "name": "Chỉnh giáp vừa vặn",
+    "start": false,
+    "effects": [
+     "60% không hao độ bền giáp da"
+    ],
+    "need": [
+     "Chế Áo giáp da ít nhất 4 lần"
+    ],
+    "links": [
+     "hunter_29"
+    ]
+   },
+   {
+    "id": "hunter_33",
+    "n": 33,
+    "name": "Chiến lợi phẩm thợ săn",
+    "start": false,
+    "effects": [
+     "5% nhận thêm vật phẩm từ quái rơi"
+    ],
+    "need": [
+     "Hạ quái tổng cộng 400"
+    ],
+    "links": [
+     "hunter_30"
+    ]
+   },
+   {
+    "id": "hunter_34",
+    "n": 34,
+    "name": "Tốc độ di chuyển",
+    "start": false,
+    "effects": [
+     "Tốc độ di chuyển +4% (khi mặc đủ giáp da)"
+    ],
+    "need": [],
+    "links": [
+     "hunter_25"
+    ]
+   },
+   {
+    "id": "hunter_35",
+    "n": 35,
+    "name": "Thợ săn lão luyện",
+    "start": false,
+    "effects": [
+     "Kinh nghiệm từ giết quái +35%"
+    ],
+    "need": [],
+    "links": [
+     "hunter_28"
+    ]
+   },
+   {
+    "id": "hunter_36",
+    "n": 36,
+    "name": "Mũi tên nặng",
+    "start": false,
+    "effects": [
+     "100% gây Chậm 1 (2 giây) lên kẻ địch"
+    ],
+    "need": [],
+    "links": [
+     "hunter_31"
+    ]
+   },
+   {
+    "id": "hunter_37",
+    "n": 37,
+    "name": "Khó nắm bắt",
+    "start": false,
+    "effects": [
+     "Tốc độ di chuyển +50% (khi ngồi xổm)"
+    ],
+    "need": [],
+    "links": [
+     "hunter_34"
+    ]
+   },
+   {
+    "id": "hunter_38",
+    "n": 38,
+    "name": "Né sát thương đạn",
+    "start": false,
+    "effects": [
+     "Né đòn bắn +1%"
+    ],
+    "need": [],
+    "links": [
+     "hunter_29"
+    ]
+   },
+   {
+    "id": "hunter_39",
+    "n": 39,
+    "name": "May mắn",
+    "start": false,
+    "effects": [
+     "May mắn +10%"
+    ],
+    "need": [],
+    "links": [
+     "hunter_30"
+    ]
+   },
+   {
+    "id": "hunter_40",
+    "n": 40,
+    "name": "Sát thương đạn",
+    "start": false,
+    "effects": [
+     "Sát thương đạn bắn +1%"
+    ],
+    "need": [],
+    "links": [
+     "hunter_18"
+    ]
+   },
+   {
+    "id": "hunter_41",
+    "n": 41,
+    "name": "Né sát thương đạn",
+    "start": false,
+    "effects": [
+     "Né đòn bắn +2%"
+    ],
+    "need": [],
+    "links": [
+     "hunter_38"
+    ]
+   },
+   {
+    "id": "hunter_42",
+    "n": 42,
+    "name": "May mắn",
+    "start": false,
+    "effects": [
+     "May mắn +10%"
+    ],
+    "need": [],
+    "links": [
+     "hunter_39"
+    ]
+   },
+   {
+    "id": "hunter_43",
+    "n": 43,
+    "name": "Sát thương đạn",
+    "start": false,
+    "effects": [
+     "Sát thương đạn bắn +1%"
+    ],
+    "need": [],
+    "links": [
+     "hunter_40"
+    ]
+   },
+   {
+    "id": "hunter_44",
+    "n": 44,
+    "name": "Né sát thương đạn",
+    "start": false,
+    "effects": [
+     "Né đòn bắn +3%"
+    ],
+    "need": [],
+    "links": [
+     "hunter_41",
+     "hunter_60"
+    ]
+   },
+   {
+    "id": "hunter_45",
+    "n": 45,
+    "name": "May mắn",
+    "start": false,
+    "effects": [
+     "May mắn +10%"
+    ],
+    "need": [],
+    "links": [
+     "hunter_42",
+     "hunter_61"
+    ]
+   },
+   {
+    "id": "hunter_46",
+    "n": 46,
+    "name": "Sát thương đạn",
+    "start": false,
+    "effects": [
+     "Sát thương đạn bắn +1%"
+    ],
+    "need": [],
+    "links": [
+     "hunter_43",
+     "hunter_59"
+    ]
+   },
+   {
+    "id": "hunter_47",
+    "n": 47,
+    "name": "Nhân đôi đồ trong rương",
+    "start": false,
+    "effects": [
+     "1% nhận thêm vật phẩm từ rương"
+    ],
+    "need": [],
+    "links": [
+     "hunter_33"
+    ]
+   },
+   {
+    "id": "hunter_48",
+    "n": 48,
+    "name": "Tốc độ bắn cung",
+    "start": false,
+    "effects": [
+     "Tốc độ dùng thức ăn +4%"
+    ],
+    "need": [],
+    "links": [
+     "hunter_19"
+    ]
+   },
+   {
+    "id": "hunter_49",
+    "n": 49,
+    "name": "Né sát thương",
+    "start": false,
+    "effects": [
+     "Tỉ lệ né +5% (khi mặc đủ giáp da)"
+    ],
+    "need": [],
+    "links": [
+     "hunter_32"
+    ]
+   },
+   {
+    "id": "hunter_50",
+    "n": 50,
+    "name": "Nhân đôi đồ trong rương",
+    "start": false,
+    "effects": [
+     "1% nhận thêm vật phẩm từ rương"
+    ],
+    "need": [],
+    "links": [
+     "hunter_47"
+    ]
+   },
+   {
+    "id": "hunter_51",
+    "n": 51,
+    "name": "Tốc độ bắn cung",
+    "start": false,
+    "effects": [
+     "Tốc độ dùng thức ăn +5%"
+    ],
+    "need": [],
+    "links": [
+     "hunter_48"
+    ]
+   },
+   {
+    "id": "hunter_52",
+    "n": 52,
+    "name": "Né sát thương",
+    "start": false,
+    "effects": [
+     "Tỉ lệ né +10% (khi mặc đủ giáp da)"
+    ],
+    "need": [],
+    "links": [
+     "hunter_49"
+    ]
+   },
+   {
+    "id": "hunter_53",
+    "n": 53,
+    "name": "Nhân đôi đồ trong rương",
+    "start": false,
+    "effects": [
+     "1% nhận thêm vật phẩm từ rương"
+    ],
+    "need": [],
+    "links": [
+     "hunter_50"
+    ]
+   },
+   {
+    "id": "hunter_54",
+    "n": 54,
+    "name": "Tốc độ bắn cung",
+    "start": false,
+    "effects": [
+     "Tốc độ dùng thức ăn +6%"
+    ],
+    "need": [],
+    "links": [
+     "hunter_51"
+    ]
+   },
+   {
+    "id": "hunter_55",
+    "n": 55,
+    "name": "Né sát thương",
+    "start": false,
+    "effects": [
+     "Tỉ lệ né +15% (khi mặc đủ giáp da)"
+    ],
+    "need": [],
+    "links": [
+     "hunter_52"
+    ]
+   },
+   {
+    "id": "hunter_56",
+    "n": 56,
+    "name": "Săn kho báu",
+    "start": false,
+    "effects": [
+     "10% nhận thêm vật phẩm từ rương"
+    ],
+    "need": [],
+    "links": [
+     "hunter_53"
+    ]
+   },
+   {
+    "id": "hunter_57",
+    "n": 57,
+    "name": "Bắn liên tục",
+    "start": false,
+    "effects": [
+     "Tốc độ dùng thức ăn +60%",
+     "Sát thương chí mạng +10% với đạn bắn"
+    ],
+    "need": [],
+    "links": [
+     "hunter_54"
+    ]
+   },
+   {
+    "id": "hunter_58",
+    "n": 58,
+    "name": "Nhào lộn",
+    "start": false,
+    "effects": [
+     "Sát thương nhận vào -95% (khi mặc đủ giáp da)"
+    ],
+    "need": [],
+    "links": [
+     "hunter_55"
+    ]
+   },
+   {
+    "id": "hunter_59",
+    "n": 59,
+    "name": "Hiệu ứng đạn đạo",
+    "start": false,
+    "effects": [
+     "Sát thương đạn bắn +1%, tăng theo khoảng cách tới mục tiêu"
+    ],
+    "need": [],
+    "links": []
+   },
+   {
+    "id": "hunter_60",
+    "n": 60,
+    "name": "Giáp hai lớp",
+    "start": false,
+    "effects": [
+     "Sát thương nhận vào -15% (khi mặc đủ giáp da)"
+    ],
+    "need": [],
+    "links": []
+   },
+   {
+    "id": "hunter_61",
+    "n": 61,
+    "name": "Kẻ ăn mày may mắn",
+    "start": false,
+    "effects": [
+     "May mắn +1"
+    ],
+    "need": [],
+    "links": []
+   }
+  ]
+ }
+}

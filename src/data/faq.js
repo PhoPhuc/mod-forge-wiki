@@ -277,6 +277,25 @@ const FAQ_BASE = [
     links: [],
     kw: "gravestone mộ bia obituary cáo phó revive hấp hối cứu người chết death",
   },
+  {
+    id: "combat-lava", cat: "combat",
+    q: "Chết dưới lava, dưới nước hoặc rơi xuống hư không thì Mộ bia có giữ đồ không?",
+    a: "Có trong các trường hợp thường gặp. Mod lưu toàn bộ đồ vào bản ghi cái chết ngay lúc bạn chết, rồi đặt mộ thay chỗ lava hoặc nước tại nơi chết, nên đồ không rơi ra để cháy hay trôi. Nội dung này đọc từ mã của mod GraveStone 1.0.35, chưa được thử trong game.",
+    steps: [
+      "Lúc chết, mod lưu túi đồ, giáp, tay phụ, đồ đang mặc, các vật phẩm rơi khác và kinh nghiệm vào một bản ghi có ID riêng.",
+      "Lava và nước nằm trong danh sách khối mà mộ được thay thế, nên mộ đặt ngay tại chỗ bạn chết. Nếu khối dưới mộ trống hoặc là chất lỏng, mod đặt thêm một khối đất làm nền.",
+      "Nếu bạn rơi xuống đáy thế giới, vị trí được nâng lên sát đáy rồi tìm lên trên khối thay thế được đầu tiên để đặt mộ.",
+      "Nếu không tìm được chỗ đặt, mộ không xuất hiện. Đồ vẫn nằm trong bản ghi, và quản trị viên khôi phục bằng lệnh /restore hoặc /restoreinventory kèm ID cái chết ghi trong Cáo phó và log máy chủ.",
+      "Khi quay lại lấy đồ: đứng cạnh mộ và ngồi xuống, hoặc đập mộ, nếu máy chủ bật hai tùy chọn nhận đồ này.",
+    ],
+    tips: [
+      "Mang Thuốc kháng lửa trước khi đến lấy đồ giữa hồ lava.",
+      "Chưa kiểm chứng: lava có chảy lại lên mộ hay không, và đồ của mod khác có vào bản ghi hay không.",
+      "Luật keepInventory đang bật thì không có mộ vì đồ được giữ sẵn.",
+    ],
+    links: [],
+    kw: "gravestone mộ bia lava dung nham nước hư không void chết đáy thế giới restore cáo phó lấy lại đồ",
+  },
 
   /* ───────── Ma pháp ───────── */
   {

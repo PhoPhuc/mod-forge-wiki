@@ -20,6 +20,7 @@ export const EXTRA_LINKS = {
   "ench-enchants": { items: ["apotheosis:library"] },
   "combat-roll": { items: ["combatroll:enchantment/longfooted", "combatroll:enchantment/acrobat", "combatroll:enchantment/multi_roll"] },
   "combat-dead": { items: ["gravestone:gravestone", "gravestone:obituary", "waystones:waystone"] },
+  "combat-lava": { items: ["gravestone:gravestone", "gravestone:obituary"] },
   "combat-cap": { bosses: ["cataclysm:netherite_monstrosity", "cataclysm:ignis", "cataclysm:the_leviathan"] },
   "magic-start": { items: ["irons_spellbooks:inscription_table", "irons_spellbooks:mana_ring", "irons_spellbooks:cooldown_ring", "irons_spellbooks:lesser_spell_slot_upgrade"] },
   "magic-power": { items: ["irons_spellbooks:mana_upgrade_orb", "irons_spellbooks:cooldown_upgrade_orb", "irons_spellbooks:fire_upgrade_orb", "irons_spellbooks:ice_upgrade_orb"] },
