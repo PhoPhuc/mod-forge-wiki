@@ -69,6 +69,22 @@ export default function ItemPageView({ itemId, items, itemsById, mods, recipes, 
         </div>
       </Item>
 
+      {item.tier && (
+        <Item as="section" className="tier-card" aria-label="Hạng và thông số">
+          {item.tier.rank && <div className={`rank-badge rank-${item.tier.rank.toLowerCase()}`} title={`Hạng ${item.tier.rank}`}><strong>{item.tier.rank}</strong><span>Hạng</span></div>}
+          <div className="tier-card-body">
+            <div className="tier-card-tags">
+              {item.tier.game && <span className="badge badge-boss">{item.kind === "effect" ? "Loại" : item.tier.game.startsWith("Cấp ") ? "Kệ" : "Độ hiếm"}: {item.tier.game}</span>}
+              {item.tier.material && <span className="badge">Vật liệu: {item.tier.material}</span>}
+            </div>
+            {item.tier.info && item.tier.info.length > 0 && (
+              <dl className="tier-info">{item.tier.info.map(([k, v]) => <div key={k}><dt>{k}</dt><dd>{v}</dd></div>)}</dl>
+            )}
+            {item.tier.basis && <p className="tier-basis">{item.tier.basis}. Số liệu đọc từ mã nguồn mod, giá trị mặc định (server có thể chỉnh).</p>}
+          </div>
+        </Item>
+      )}
+
       <Item as="section" className="prose-section">
         <h2 className="sec-h"><img src="./assets/ui/enchanted_book.png" alt="" width="24" height="24" className="sec-ico" />Công dụng</h2>
         {func ? <p>{func}</p> : <p style={{ color: "var(--ink-secondary)" }}>Chưa có mô tả công dụng cho mục này.</p>}

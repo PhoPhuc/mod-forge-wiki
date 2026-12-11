@@ -2,12 +2,13 @@ import React, { useMemo, useState } from "react";
 import { LADDERS, WEAPON_STAGES } from "../data/tiers";
 import gems from "../data/gems.json";
 import attrGroups from "../data/attributes.json";
+import { Stagger, Item } from "../motion";
 import { normalizeText } from "../utils/search";
 
 const TABS = [
   { id: "ladder", label: "Bậc trong game", icon: "nether_star" },
   { id: "gem", label: "Xếp hạng ngọc", icon: "emerald" },
-  { id: "weapon", label: "Xếp hạng vũ khí", icon: "diamond_sword" },
+  { id: "weapon", label: "Xếp hạng vật phẩm", icon: "diamond_sword" },
   { id: "boss", label: "Xếp hạng Boss", icon: "totem_of_undying" },
   { id: "attr", label: "Thuộc tính", icon: "enchanted_book" },
 ];
@@ -31,6 +32,17 @@ function TierRow({ tier, label, note, children }) {
     </div>
   );
 }
+
+const CATS = [
+  { id: "weapon", label: "Vũ khí", test: (it) => it.kind === "weapon" || it.tier?.info?.some(([k]) => k === "DPS lý thuyết"), how: "Xếp theo DPS (sát thương × tốc độ đánh) so với mọi vũ khí có số liệu; vũ khí không có số chiến đấu xếp theo độ hiếm trong game." },
+  { id: "armor", label: "Giáp", test: (it) => it.kind === "armor" || it.tier?.info?.some(([k]) => k === "Cả bộ"), how: "Xếp theo tổng giáp, độ cứng và kháng đẩy lùi của cả bộ; cùng một bộ thì mọi mảnh cùng hạng." },
+  { id: "spell", label: "Phép thuật", test: (it) => it.kind === "spell", how: "Xếp theo độ hiếm phép trong game (Thường, Ít gặp, Hiếm, Sử thi, Huyền thoại)." },
+  { id: "enchantment", label: "Phù phép", test: (it) => it.kind === "enchantment", how: "Xếp theo độ hiếm phù phép trong game (Thường đến Rất hiếm)." },
+  { id: "shelf", label: "Kệ sách", test: (it) => it.kind === "block" && it.tier?.info?.some(([k]) => k === "Cấp phù phép tối đa"), how: "Xếp theo cấp phù phép tối đa của kệ (gấp đôi Eterna tối đa)." },
+  { id: "item", label: "Vật phẩm khác", test: (it) => (it.kind === "item" || it.kind === "block") && it.tier?.rank, how: "Xếp theo độ hiếm trong game, hoặc bậc nguyên liệu và nâng cấp của mod." },
+];
+const RANK_LABEL = { S: "Đỉnh cao", A: "Mạnh", B: "Khá", C: "Cơ bản", D: "Thấp" };
+const SHOW = 36;
 
 const gemTier = (g) => (g.lines.length >= 5 ? "S" : g.lines.length === 4 ? "A" : g.lines.length === 3 ? "B" : "C");
 const GEM_LABEL = { S: "Phủ 5 loại đồ", A: "Phủ 4 loại đồ", B: "Phủ 3 loại đồ", C: "Chuyên biệt" };
@@ -59,6 +71,20 @@ export default function TierView({ initialTab, itemsById = {}, bosses = [], onNa
     });
     return out;
   }, [bosses]);
+
+  const [cat, setCat] = useState("weapon");
+  const [mode, setMode] = useState("data");
+  const [more, setMore] = useState({});
+  const catRows = useMemo(() => {
+    const c = CATS.find((x) => x.id === cat);
+    const rows = { S: [], A: [], B: [], C: [], D: [] };
+    const taken = new Set();
+    for (const cc of CATS) for (const it of Object.values(itemsById)) {
+      if (!it.tier?.rank || taken.has(it.id)) continue;
+      if (cc.test(it)) { taken.add(it.id); if (cc.id === cat) rows[it.tier.rank]?.push(it); }
+    }
+    return { c, rows };
+  }, [cat, itemsById]);
 
   const resolve = (ids) => ids.map((id) => itemsById[id]).filter((it) => it && it.nameVi);
 
@@ -115,12 +141,46 @@ export default function TierView({ initialTab, itemsById = {}, bosses = [], onNa
 
       {tab === "weapon" && (
         <div>
-          <p className="faq-note">Xếp theo giai đoạn game đạt được vũ khí, tức nguyên liệu và công đoạn cần có, không phải số sát thương. Vũ khí Độc nhất của Simply Swords nằm trong rương hầm ngục nên không xếp theo giai đoạn.</p>
-          {WEAPON_STAGES.map((s) => (
-            <TierRow key={s.tier} tier={s.tier} label={s.label} note={s.note}>
-              {resolve(s.items).map((it) => <ItemChip key={it.id} it={it} onNavigate={onNavigate} />)}
-            </TierRow>
-          ))}
+          <div className="filter-bar" role="group" aria-label="Loại vật phẩm">
+            {CATS.map((c) => (
+              <button key={c.id} type="button" className={`tab-btn ${cat === c.id ? "active" : ""}`} onClick={() => setCat(c.id)}>{c.label}</button>
+            ))}
+          </div>
+          {cat === "weapon" && (
+            <div className="filter-bar" role="group" aria-label="Cách xếp">
+              <button type="button" className={`tab-btn ${mode === "data" ? "active" : ""}`} onClick={() => setMode("data")}>Theo chỉ số</button>
+              <button type="button" className={`tab-btn ${mode === "stage" ? "active" : ""}`} onClick={() => setMode("stage")}>Theo giai đoạn đạt được</button>
+            </div>
+          )}
+          {cat === "weapon" && mode === "stage" ? (
+            <>
+              <p className="faq-note">Xếp theo giai đoạn game đạt được vũ khí, tức nguyên liệu và công đoạn cần có, không phải số sát thương. Vũ khí Độc nhất của Simply Swords nằm trong rương hầm ngục nên không xếp theo giai đoạn.</p>
+              {WEAPON_STAGES.map((s) => (
+                <TierRow key={s.tier} tier={s.tier} label={s.label} note={s.note}>
+                  {resolve(s.items).map((it) => <ItemChip key={it.id} it={it} onNavigate={onNavigate} />)}
+                </TierRow>
+              ))}
+            </>
+          ) : (
+            <>
+              <p className="faq-note">{catRows.c.how} Số liệu đọc từ mã nguồn các mod; mở từng vật phẩm để xem chi tiết.</p>
+              <Stagger delay={0.05} key={cat}>
+                {["S", "A", "B", "C", "D"].map((t) => {
+                  const list = catRows.rows[t];
+                  if (!list.length) return null;
+                  const key = `${cat}-${t}`; const all = more[key];
+                  return (
+                    <Item key={t}>
+                      <TierRow tier={t} label={`${RANK_LABEL[t]} (${list.length})`}>
+                        {(all ? list : list.slice(0, SHOW)).map((it) => <ItemChip key={it.id} it={it} onNavigate={onNavigate} />)}
+                        {!all && list.length > SHOW && <button type="button" className="tab-btn" onClick={() => setMore((m) => ({ ...m, [key]: true }))}>Xem thêm {list.length - SHOW}</button>}
+                      </TierRow>
+                    </Item>
+                  );
+                })}
+              </Stagger>
+            </>
+          )}
         </div>
       )}
 

@@ -83,6 +83,8 @@ export default function ItemCatalogView({ items, mods, onSelectItem, initialMod,
                     <strong>{stripSectionCodes(it.nameVi)}</strong>
                     <span className="pg-sub">{it.func ? it.func : stripSectionCodes(it.nameEn)}</span>
                   </span>
+                  {it.tier?.game && ["weapon", "armor", "spell", "enchantment"].includes(it.kind) && <span className="rar-chip" title="Độ hiếm trong game">{it.tier.game}</span>}
+                  {it.tier?.rank && <span className={`rank-chip rank-${it.tier.rank.toLowerCase()}`} title="Hạng trong pack">{it.tier.rank}</span>}
                   <span className="pg-tag">{modName[it.modid] || it.modid}</span>
                 </a>
               </Row>

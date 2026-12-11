@@ -2,6 +2,7 @@ import React, { Suspense, startTransition, useEffect, useLayoutEffect, useMemo, 
 import modsData from "./data/mods.json";
 import itemsRaw from "./data/items.json";
 import descData from "./data/descriptions.json";
+import tierData from "./data/itemTiers.json";
 import recipesData from "./data/recipes.json";
 import patchouliData from "./data/patchouli.json";
 import entitiesData from "./data/entities.json";
@@ -31,6 +32,8 @@ function PageLoading() {
 
 const itemsData = itemsRaw.map((it) => {
   const d = descData[it.id];
+  const tr = tierData[it.id];
+  it = tr ? { ...it, tier: tr } : it;
   return d ? { ...it, func: d.func, obtain: d.obtain, stats: d.stats, skills: d.skills, conf: d.conf, nameVi: d.nameVi || it.nameVi } : it;
 });
 
